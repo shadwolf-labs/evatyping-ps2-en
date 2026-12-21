@@ -1,0 +1,114 @@
+# clip	Japanese (consensus of Whisper large-v3, large-v2, anime-whisper; [ctx] = settled by context)	English (subtitle; empty = no words)	notes
+ET0V001	新世紀エヴァンゲリオン タイピングE計画	Neon Genesis Evangelion: Typing Project E	title call
+ET0V002	特務機関NERVへようこそ。私は技術部第一課、伊吹マヤよ。NERVの日常業務をこなすには、タッチタイピングができるととても便利なの。大丈夫、タッチタイプのできない人も、もっと早く打てるようになりたい人も、私がまとめて面倒見るから。	Welcome to NERV, the special agency. I'm Maya Ibuki, Technology Department, Section One.|Touch-typing makes NERV's daily work so much easier.|Don't worry. If you can't touch-type yet, or you want to type faster,|I'll look after all of you.	Maya
+ET0V003	リラックスしていいわよ。ここで教えるのは基本中の基本。何にも難しくないから。	You can relax. I'm only teaching the very basics here.|There's nothing difficult at all.	Maya
+ET0V004	ジェットアロンが操作不能？大変！早く止めないと、炉心融解するわ！	Jet Alone is out of control? Oh no!|If we don't stop it soon, its reactor will melt down!	炉心融解 [ctx]
+ET0V005	射撃訓練よ。頑張って。	Target practice. Good luck.	
+ET0V006	海に浮かぶ船をジャンプするのね。ちょっと怖い…	So you jump across ships on the sea. That's a little scary...	
+ET0V007	あなたは大丈夫？	Will you be all right?	
+ET0V008	息を合わせてユニゾンするの。焦らないで、落ち着いて。	Breathe together and move in unison. Don't rush. Stay calm.	
+ET0V009	使徒がMAGIに侵入！？先輩には言えない。私たちで何とかするのよ。	The Angel's inside the MAGI?! I can't tell Sempai.|We have to handle this ourselves.	
+ET0V010	これは、頑張ったあなたにご褒美。楽しくやりましょう。	This is a reward for all your hard work. Let's have fun.	
+ET0V011	じゃあ、今日はこれぐらいで。お疲れ様でした。	Well, that's enough for today. Good work.	
+ET1V001	レッスン1は基本的なタイピングの練習ね。ここは私が教えます。レクチャーでは姿勢とホームポジションを教えるわ。次のレベル1では指の練習ね。指が自由に動くようになったら、レベル2、英数入力の練習よ。その次はレベル3、ローマ字入力ね。一通り終わったら、やっと実践よ。基本をちゃんとやれば、赤木博士みたいに早くキーボードを打てるようになるわよ。先輩って素敵なんだから。うーん、そんなにすぐには上達しないけど、根気強く頑張りましょう。	Lesson 1 is basic typing practice. I'll be your teacher here.|In the Lecture I'll teach you posture and the home position.|Next, Level 1 is finger practice.|Once your fingers move freely, Level 2 is letters and numbers.|After that comes Level 3, romaji input.|When you've done all that, it's finally the real thing.|Get the basics right and you'll type as fast as Dr. Akagi.|Sempai is just wonderful.|Hmm, you won't improve overnight, but let's keep at it.	赤木 [ctx]; L3 rewrite? (romaji level becomes English)
+ET1V002	レクチャーを始めます。私はこう見えても、教える時は厳しいのよ？ふふ、覚悟してね！	Let's begin the Lecture. I may not look it, but I'm strict when I teach.|Hehe, be ready!	
+ET1V003	タイピングを早くしようと思ったら、タッチタイピングをすることね。指をいつも決められた位置、そう、ホームポジションね。そこに置いて、キーボードを見ないで打つの。これが基本よ。キーボードを見ないなんて、不安？でも、打った文字は画面に出るんだし、それを見るようにして打てば、そのうち慣れるわ。	If you want to type faster, learn to touch-type.|Keep your fingers in their set places - yes, the home position -|and type without looking at the keyboard. That's the basic idea.|Not looking at the keyboard makes you nervous?|But what you type shows up on the screen.|Watch that as you type and you'll soon get used to it.	
+ET1V004	タイピングするときは猫背はダメよ。椅子に深く腰掛けて、背筋を伸ばすの。うん、そう。その方が素敵よ。画面が気持ち下に見えるぐらいがいいから、椅子の高さはちゃんと調整してね。クッションとか使うのもいいわよ。	No slouching when you type.|Sit well back in your chair and straighten your back.|Yes, like that. You look much nicer that way.|The screen should be a little below eye level,|so adjust the height of your chair. A cushion can help too.	
+ET1V005	A・S・D・F・J・K・L・セミコロンの上に指を置いてみてね。左手の人差し指がF、右手の人差し指がJよ、念のため。そう、その位置がホームポジションと言われているの。キーボードの種類によっては出っ張りがついてるのもあるわ。あなたのはどう？指を動かしたら必ずここに戻ってくるように心がけてね。	Try putting your fingers on A, S, D, F, J, K, L and semicolon.|Just so you know: left index finger on F, right index finger on J.|Yes, that position is called the home position.|Some keyboards have little bumps on those keys.|How about yours?|Whenever you move your fingers, always come back here.	
+ET1V006	人差し指の守備範囲って広いわ。でも、一番よく動くのも人差し指だから、大丈夫かな？	Your index fingers cover a lot of keys.|But they're also the fingers that move best, so you'll be fine.	
+ET1V007	中指の担当するエリアには、IとかEとか、割と必要な文字が多いのよね。	Your middle fingers handle quite a few important letters, like I and E.	
+ET1V008	薬指って、あまりよく動かないの。でも、薬指の範囲にある文字って、使用頻度が少ないから、安心かもね。	Ring fingers don't move very well.|But their letters aren't used much, so don't worry.	
+ET1V009	小指で打つ文字って、A以外は滅多に使わないのよ。問題作るのだって大変だったんだから。	Apart from A, the little-finger letters hardly ever get used.|Making up exercises for them was hard work!	A [ctx: 絵 = エー]
+ET1V010	これで一通り教えたわね。いい？決してキーボードを見てはダメよ。キーボードを見る癖がついたら布かなんかで隠してもいいかもね。とにかく見ないで打てること。あと時々英文を打つ練習を繰り返してね。習うより慣れろ、そういうこと。	That covers everything. Now listen: never look at the keyboard.|If you get into the habit, you could cover it with a cloth or something.|What matters is typing without looking.|And practice typing English text now and then.|Practice makes perfect. That's all there is to it.	
+ET1V011	さあ、練習よ。画面に出る文字を打つの。4文字打ったらスペースを押して次に行ってね。これから出る文字は人差し指で打てるものだけよ。	Now, practice. Type the letters that appear on the screen.|After 4 letters, press Space to go on to the next.|The letters coming up can all be typed with your index fingers.	
+ET1V012	ここでは中指も使いましょう。難しくなるわよ。	Here we'll use the middle fingers too. It gets harder.	
+ET1V013	薬指が増えるけど、あまり考えて打たないことね。失敗を重ねるうちに早くなるわ。最初からパーフェクトなんて無理だもの。	Now the ring fingers join in, but don't think too hard as you type.|You get faster by making mistakes. Nobody's perfect from the start.	
+ET1V014	さあ、全部の指を使って、例題を打ってみましょう。なんたって、指の練習はこれが最後なんだから。	Now let's type the exercises with all your fingers.|After all, this is the last finger practice.	
+ET1V015	ここはアルファベットの打ち込みね。慣れてくると、画面に文字が出たら指が勝手に動いちゃうものよ。あなたもそうなるように頑張って！	Here you type the alphabet. Once you're used to it,|your fingers move by themselves when a letter appears.|Work hard so you can do that too!	
+ET1V016	数字の練習ね。テンキーを使わないでも大丈夫になれば、ノートパソコンで有利よ。	Number practice. If you can manage without the number pad,|that's a big help on a laptop.	テンキー [ctx]
+ET1V017	じゃあ、総合練習ね。ここまでくればもう楽ちんよ。	Now, review practice. If you've come this far, it's a breeze.	
+ET1V018	私もローマ字入力って苦手なのよね。小文字と「ン」がいつも遅れちゃうの。キーボードはもともと英語のために作られたのに、それで日本語扱うんだから難しくって当然といえば当然なんだけど。うまくやろうね。	I'm not good at romaji input either.|Small kana and "n" always slow me down.|Keyboards were made for English in the first place,|so of course Japanese is hard on them. Let's do our best.	L3 lists become English: rewrite?
+ET1V019	濁音。濁る音ね。ガギグゲゴとかパピプペポよね。これって面倒だし、よく間違うし、鬱陶しいのよね。	Voiced sounds - "ga, gi, gu, ge, go" or "pa, pi, pu, pe, po".|They're a pain, easy to get wrong, and just plain annoying.	L3 lists become English: rewrite?
+ET1V020	ローマ字入力のおさらいよ。これがちゃんとできたら、このレッスンはおしまいね。	A review of romaji input. Get this right and the lesson's over.	L3 lists become English: rewrite?
+ET1V021	お疲れ様でした。	Good work.	
+ET1V022	はい、おしまいね。次に行くわよ。	All right, that's it. On to the next one.	
+ET1V023	少し難しかったかな？	Was that a bit hard?	
+ET1V024	頑張ったわね。次はもっと難しいわよ。できるかな？	You worked hard. The next one is harder. Can you do it?	
+ET1V025	ふぅ、あまり良くないわね。	Whew... not so good.	
+ET1V026	ちょっと休憩する？	Want to take a little break?	
+ET1V027	合格よ！すごく上手じゃない！驚いちゃった！	You passed! You're really good! I'm amazed!	
+ET1V028	頑張ってはいるけれど、うーん、もう少しね。	You're trying hard, but... hmm, not quite there.	
+ET1V029	やるじゃない！もう実戦でも問題ないんじゃないかしら！	Not bad at all! I think you're ready for the real thing!	
+ET1V030	まずまずの結果ね。次は実戦です。	A decent result. Next is the real thing.	
+ET1V031	早いのね。いつの間にこんなに上達したの？でも素敵よ！	You're fast! When did you get this good? That's wonderful!	
+ET1V032	頑張って！集中すれば何とかなるから！	Hang in there! If you concentrate, you can do it!	
+ET1V033	ここまで、ほとんどミスなしよ。すごいわ。	Almost no mistakes so far. Amazing.	
+ET1V034	ちょっと間違ったね。でも、気にしちゃダメよ。	You made a few mistakes. But don't let it bother you.	
+ET1V035	ご苦労様。次に行く前にちょっと休憩しましょうか。飲み物は何がいい？	Good work. Let's take a short break before the next one.|What would you like to drink?	
+ET1V036	このままだと…私にはこれ以上手助けはできないし…	At this rate... there's nothing more I can do to help...	
+ET1V037	反復練習を忘れずにね。	Don't forget to keep practicing.	
+ET1V038	うまくいったじゃない！うふふ、でも私だって負けないんだから！	That went well! Hehe, but I won't lose to you!	
+ET1V039	困ったわね。もう少し早く打てるようにならないと、先輩になんて報告していいのか、困るわ。	Oh dear. You need to type a little faster,|or I won't know what to tell Sempai.	打てる (2 of 3)
+ET1V040	合格！どう？タッチタイピングって簡単でしょ？	You passed! See? Touch-typing is easy, isn't it?	
+ET1V041	うーん、なんとか頑張ってきたけど、この先もっとつらくなるし、ノルマも厳しくなるし…	Hmm, you've managed so far, but it gets harder from here,|and the quotas get tougher...	
+ET1V042	あ、ごめんね、励ますつもりだったのに。	Oh, sorry. I meant to cheer you up.	
+ET1V043	すごーい！あとは実戦あるのみですね。	Amazing! Now all that's left is the real thing.	
+ET1V044	えっと、もっと頑張らないとどうにもならないわ。早い人はもっとたくさんいるんだから。	Um, you'll have to try much harder.|Lots of people are faster than that.	
+ET2V001	暴走したJAを止める方法は一つだけ。画面に従って正しくタイピングすることなの。ミスタイプをするとJAに置いていかれるから、間違えないようにね。JAが炉心融解したら、旧東京はきっと全滅だわ。ここも無事じゃないから、絶対に食い止めてね。お願い。	There's only one way to stop the runaway JA:|type correctly, following the screen.|If you mistype, JA will leave you behind, so don't make mistakes.|If JA's reactor melts down, old Tokyo will surely be wiped out.|We won't be safe here either, so you have to stop it. Please.	炉心融解 [ctx]
+ET2V002	さあ、張り切っていこう！	Okay, let's give it everything!	
+ET2V003	楽勝！楽勝！	Easy! Easy!	
+ET2V004	よっしゃー！	All right!	
+ET2V005	うーん、気持ちいいわ！	Mmm, that feels great!	
+ET2V006	（叫び声）		shout, no words
+ET2V007	なんか、やーな感じ…	I've got a bad feeling about this...	
+ET2V008	くぅー！なんでなの！	Ugh! Why?!	
+ET3V001	使徒のATフィールドを破壊するには、単語を正しくタイピングすればいいのよ。でも、制限時間を過ぎたらダメージを受けるから気をつけて。ミスタイプはしても構わないけど、時間のロスになるから、焦らず、早く、正確にね。	To break the Angel's AT Field, just type the words correctly.|But if you go over the time limit, you take damage, so be careful.|Mistypes are allowed, but they waste time,|so stay calm: fast and accurate.	
+ET3V002	さあ、張り切っていこう！	Okay, let's give it everything!	
+ET3V003	（うめき声）		grunt
+ET3V004	（うめき声）		grunt
+ET3V005	このぉっ！	Take this!	
+ET3V006	やったわね！	You did it!	
+ET3V007	ありがとね、レイ。	Thanks, Rei.	
+ET3V008	ナイス、アスカ！	Nice one, Asuka!	
+ET3V009	やる気がないのか？	Don't you want to do this?	
+ET3V010	落ち着いていくんだ、レイ。	Stay calm, Rei.	
+ET3V011	もっと周りを見ろ！	Watch your surroundings!	
+ET4V001	使徒が海中にいるから、次々に船を飛び移ってそれを避けるのよ。でもタイプミスをすると攻撃を受けてしまうの。2号機の装甲は他のエヴァより固いけど、使徒も強力だからしっかりね。	The Angel is under the sea, so leap from ship to ship to avoid it.|But if you mistype, it will attack you.|Unit-02's armor is tougher than the other Evas',|but the Angel is strong too, so be careful.	
+ET4V002	さあ、どっからでもかかってらっしゃい！	Come on, bring it on!	Asuka
+ET4V003	ふふん、ちょろいちょろい！	Hmph, piece of cake!	
+ET4V004	まっ、ざっとこんなもんかしら。	Well, that's about how it goes.	
+ET4V005	バカ！何やってんのよ！超ムカつく！	Idiot! What are you doing?! That really pisses me off!	
+ET5V001	上から下に流れてくる文字をその通りにタイピングすれば、うまくユニゾンできるわ。文字が画面にあるうちは何度でも打ち直すことができるの。でも、文字も次々と出てくるから、焦って間違わないようにね。	Type the words flowing down the screen exactly as shown,|and you'll move in perfect unison.|While a word is on screen, you can retype it as often as you like.|But the words keep coming, so don't panic and make mistakes.	
+ET5V002	すごいわ、アスカ！	That's amazing, Asuka!	
+ET5V003	びっくりすることないじゃん。当然のことだもの。	Nothing to be surprised about. It's only natural.	Asuka
+ET5V004	ざっとこんなもんかしら？今度はこれ以上の成績を目指すわよ。	How's that? Next time I'm aiming even higher.	
+ET5V005	アスカ、すごいや！	Asuka, that's amazing!	Shinji
+ET5V006	なんか、わかんなくなっちゃって。	I kind of got lost...	Shinji
+ET5V007	わからないって、あんたバカ？	"Got lost"? Are you stupid?	Asuka (ADV: "Are you stupid?")
+ET5V008	バカ！何やってんのよ！	Idiot! What are you doing?!	
+ET5V009	ごめんなさい…	I'm sorry...	Shinji
+ET6V001	MAGIがハッキングされるなんて、あっちゃいけないことよ。画面の文字を正しく打ち続ければ、ハッキングを阻止できる。ハッキングなんてされたら、先輩が…お願い、頑張って！	The MAGI must never be hacked.|If you keep typing the words on screen correctly, you can stop it.|If they get hacked, Sempai will... Please, do your best!	
+ET6V002	メルキオール、使徒にリプログラムされました！	Melchior has been reprogrammed by the Angel!	
+ET6V003	人工知能メルキオールより、自律自爆が提訴されました。	The artificial intelligence Melchior|has proposed autonomous self-destruction.	
+ET6V004	人工知能により、自律自爆が決議されました。自爆装置は三者一致の後、0.2秒で行われます。自爆範囲は、ジオイド深度マイナス280、マイナス140、ゼロフロアです。	Autonomous self-destruction has been approved by the artificial intelligence.|Self-destruct will take place 0.2 seconds after a unanimous decision.|Self-destruct range: geoid depth minus 280, minus 140, zero floor.	
+ET6V005	自爆装置作動まで、あと20秒。	Twenty seconds until self-destruct.	
+ET6V006	自爆装置作動まで、あと15秒。	Fifteen seconds until self-destruct.	
+ET6V007	人工知能により、自律自爆が解除されました。	Autonomous self-destruction has been cancelled by the artificial intelligence.	
+ET6V008	お疲れさま。	Good work.	Ritsuko?
+ET6V009	うふふ、ありがとう。助かるわ。	Hehe, thank you. You've been a big help.	
+ET6V010	起死回生ね。	Snatched victory from defeat.	
+ET6V011	論外ね。	Out of the question.	
+ET6V012	無様ね。	How pathetic.	Ritsuko
+ET6V013	不愉快だわ。	How unpleasant.	
+ET6V014	否決、否決。	Rejected. Rejected.	否決 [ctx: MAGI vote; all 3 models heard 秘訣]
+ET7V001	これはご褒美のゲームよ。正確にタイピングすれば、いろんなイラストを見ることができるわ。全部見ることができるかしら？ちゃんと練習してたかどうか、これでわかるわね。ふふっ	This is a reward game. Type accurately and you'll get to see all kinds of pictures.|Can you see them all? This will show whether you've been practicing. Hehe.	
+ET8V001	すっごーい！ここまでいい成績が出るなんて、見直しちゃった！	Amazing! A score this good? I'm impressed!	
+ET8V002	私が教えることなんてもうないかしら。あはは、ちょっと寂しいかな、なんて。	Maybe there's nothing left for me to teach you.|Haha, that's a little sad, I guess.	
+ET8V003	完璧です！すごいわ！正確で、それでいて早いタイピング！隠れて練習してたのかしら？	Perfect! Amazing! Accurate and fast typing!|Have you been practicing in secret?	
+ET8V004	落ち込まないで。あ、あのね、私だって最初はできなかったんだから。	Don't be down. Y-you know, I couldn't do it at first either.	
+ET8V005	ちょっと、成績が悪いわね。でも、気にしない気にしない。千里の道も一歩からってね。続けていれば、必ず上達するわ。	Your score's a bit low. But never mind, never mind.|A journey of a thousand miles begins with a single step.|Keep at it and you're sure to improve.	
+ET8V006	うーん、こればっかりは練習するしか手はないから、気持ちを切り替えて、ファイトよ！	Hmm, the only answer here is practice.|So shake it off and fight on!	
+ET8V007	気持ちを切り替えて、ファイトよ！	Shake it off and fight on!	
+ET8V008	素敵！良い成績よ！教えて私も嬉しいわ。そろそろ次のレベルに行ってもいいと思うわ。	Wonderful! A good score! I'm glad I taught you.|I think you're ready for the next level.	
+ET8V009	どうやったらここまで早くできるの？今度、教えてもらっちゃおうかな。ふふっ	How can you type so fast? Maybe you should teach me sometime. Hehe.	
+ET8V010	すごい！これ以上ないぐらいの好成績よ！さすがの私も、そろそろ油断してたら危ないかもね。	Amazing! It doesn't get better than this!|Even I'd better watch out now.	

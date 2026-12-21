@@ -1,0 +1,19 @@
+# Game data and anything extracted from it: never in git
+*.iso
+*.ISO
+*.bin
+*.BIN
+*.cue
+*.xdelta
+work/
+captures/
+out/
+test_*
+release/
+script/*.xlsx
+script/pics/
+# working notes not for the repository
+CLAUDE_CODE_PROMPT.md
+# Python / misc
+__pycache__/
+*.pyc

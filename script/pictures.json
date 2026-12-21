@@ -1,0 +1,5690 @@
+{
+ "_note": "tools/picedit.py: boxes [x0, y0, x1, y1, English, style, align, options] in work/atlas coordinates",
+ "ET_S/ET2S003": {
+  "style": "dialog",
+  "crop": [
+   0,
+   0,
+   768,
+   1024
+  ],
+  "boxes": [
+   [
+    352,
+    280,
+    626,
+    298,
+    "Creating save data. Please wait."
+   ],
+   [
+    352,
+    299,
+    548,
+    317,
+    "Loading. Please wait."
+   ],
+   [
+    352,
+    318,
+    564,
+    336,
+    "This game's data is damaged."
+   ],
+   [
+    352,
+    337,
+    548,
+    355,
+    "No data for this game."
+   ],
+   [
+    352,
+    356,
+    560,
+    393,
+    "This game's data is damaged.\nCreate the data again?"
+   ],
+   [
+    352,
+    394,
+    666,
+    430,
+    "Not enough free space on the memory card (PS2).\nSaving needs at least 68 KB of free space."
+   ],
+   [
+    352,
+    431,
+    666,
+    467,
+    "Accessing MEMORY CARD slot 1.\nPlease wait."
+   ],
+   [
+    352,
+    468,
+    666,
+    504,
+    "This memory card (PS2) is not the one\nthat was used when the game started."
+   ],
+   [
+    352,
+    505,
+    682,
+    523,
+    "Could not access the memory card (PS2)."
+   ],
+   [
+    352,
+    524,
+    666,
+    560,
+    "This memory card (PS2) has no data for this game.\nPlease choose New Player."
+   ],
+   [
+    352,
+    561,
+    666,
+    597,
+    "No memory card (PS2)."
+   ],
+   [
+    352,
+    598,
+    638,
+    631,
+    "The memory card (PS2) was removed,\nso saving failed."
+   ],
+   [
+    352,
+    632,
+    638,
+    665,
+    "The memory card (PS2) was removed,\nso it could not be accessed."
+   ],
+   [
+    352,
+    666,
+    639,
+    699,
+    "Game data will not be saved like this.\nStart the game anyway?"
+   ],
+   [
+    352,
+    849,
+    682,
+    898,
+    "The memory card (PS2) used at the start is not\nin MEMORY CARD slot 1, so saving failed.\n(Press OK to save again.)"
+   ],
+   [
+    352,
+    899,
+    678,
+    943,
+    "Up to 10 players can be registered. To add one,\nchoose Load Data and delete data\nyou no longer need.",
+    "dialog",
+    "c",
+    {
+     "bg": [
+      192,
+      192,
+      192,
+      255
+     ]
+    }
+   ],
+   [
+    352,
+    943,
+    682,
+    1024,
+    "There is no memory card (PS2) in\nMEMORY CARD slot 1. Game data will\nnot be saved like this.\nStart the game anyway?"
+   ],
+   [
+    470,
+    5,
+    518,
+    19,
+    "Confirm",
+    "title",
+    "l",
+    {
+     "valign": "c",
+     "size": 13,
+     "pad": 2
+    }
+   ],
+   [
+    6,
+    149,
+    54,
+    163,
+    "Confirm",
+    "title",
+    "l",
+    {
+     "valign": "c",
+     "size": 13,
+     "pad": 2
+    }
+   ],
+   [
+    238,
+    149,
+    286,
+    163,
+    "Confirm",
+    "title",
+    "l",
+    {
+     "valign": "c",
+     "size": 13,
+     "pad": 2
+    }
+   ],
+   [
+    470,
+    149,
+    518,
+    163,
+    "Confirm",
+    "title",
+    "l",
+    {
+     "valign": "c",
+     "size": 13,
+     "pad": 2
+    }
+   ],
+   [
+    6,
+    285,
+    54,
+    299,
+    "Confirm",
+    "title",
+    "l",
+    {
+     "valign": "c",
+     "size": 13,
+     "pad": 2
+    }
+   ],
+   [
+    6,
+    397,
+    54,
+    411,
+    "Confirm",
+    "title",
+    "l",
+    {
+     "valign": "c",
+     "size": 13,
+     "pad": 2
+    }
+   ],
+   [
+    6,
+    509,
+    54,
+    523,
+    "Confirm",
+    "title",
+    "l",
+    {
+     "valign": "c",
+     "size": 13,
+     "pad": 2
+    }
+   ],
+   [
+    6,
+    634,
+    54,
+    648,
+    "Confirm",
+    "title",
+    "l",
+    {
+     "valign": "c",
+     "size": 13,
+     "pad": 2
+    }
+   ],
+   [
+    470,
+    741,
+    518,
+    755,
+    "Confirm",
+    "title",
+    "l",
+    {
+     "valign": "c",
+     "size": 13,
+     "pad": 2
+    }
+   ],
+   [
+    6,
+    746,
+    54,
+    760,
+    "Confirm",
+    "title",
+    "l",
+    {
+     "valign": "c",
+     "size": 13,
+     "pad": 2
+    }
+   ],
+   [
+    6,
+    858,
+    54,
+    872,
+    "Confirm",
+    "title",
+    "l",
+    {
+     "valign": "c",
+     "size": 13,
+     "pad": 2
+    }
+   ],
+   [
+    6,
+    6,
+    90,
+    19,
+    "Load Data",
+    "title",
+    "l",
+    {
+     "valign": "c",
+     "size": 13,
+     "pad": 2
+    }
+   ],
+   [
+    174,
+    61,
+    245,
+    75,
+    "New Player",
+    "title",
+    "l",
+    {
+     "valign": "c",
+     "size": 13,
+     "pad": 2
+    }
+   ],
+   [
+    502,
+    78,
+    529,
+    92,
+    "Yes",
+    "dialog",
+    "c",
+    {
+     "size": 11,
+     "pad": 0
+    }
+   ],
+   [
+    30,
+    206,
+    57,
+    220,
+    "Yes",
+    "dialog",
+    "c",
+    {
+     "size": 11,
+     "pad": 0
+    }
+   ],
+   [
+    494,
+    222,
+    521,
+    236,
+    "Yes",
+    "dialog",
+    "c",
+    {
+     "size": 11,
+     "pad": 0
+    }
+   ],
+   [
+    10,
+    255,
+    37,
+    269,
+    "Yes",
+    "dialog",
+    "c",
+    {
+     "size": 11,
+     "pad": 0
+    }
+   ],
+   [
+    82,
+    358,
+    109,
+    372,
+    "Yes",
+    "dialog",
+    "c",
+    {
+     "size": 11,
+     "pad": 0
+    }
+   ],
+   [
+    82,
+    470,
+    109,
+    484,
+    "Yes",
+    "dialog",
+    "c",
+    {
+     "size": 11,
+     "pad": 0
+    }
+   ],
+   [
+    494,
+    814,
+    521,
+    828,
+    "Yes",
+    "dialog",
+    "c",
+    {
+     "size": 11,
+     "pad": 0
+    }
+   ],
+   [
+    82,
+    819,
+    109,
+    833,
+    "Yes",
+    "dialog",
+    "c",
+    {
+     "size": 11,
+     "pad": 0
+    }
+   ],
+   [
+    82,
+    971,
+    109,
+    985,
+    "Yes",
+    "dialog",
+    "c",
+    {
+     "size": 11,
+     "pad": 0
+    }
+   ],
+   [
+    604,
+    78,
+    634,
+    92,
+    "No",
+    "dialog",
+    "c",
+    {
+     "size": 11,
+     "pad": 0
+    }
+   ],
+   [
+    132,
+    206,
+    162,
+    220,
+    "No",
+    "dialog",
+    "c",
+    {
+     "size": 11,
+     "pad": 0
+    }
+   ],
+   [
+    596,
+    222,
+    626,
+    236,
+    "No",
+    "dialog",
+    "c",
+    {
+     "size": 11,
+     "pad": 0
+    }
+   ],
+   [
+    96,
+    255,
+    126,
+    269,
+    "No",
+    "dialog",
+    "c",
+    {
+     "size": 11,
+     "pad": 0
+    }
+   ],
+   [
+    184,
+    358,
+    214,
+    372,
+    "No",
+    "dialog",
+    "c",
+    {
+     "size": 11,
+     "pad": 0
+    }
+   ],
+   [
+    184,
+    470,
+    214,
+    484,
+    "No",
+    "dialog",
+    "c",
+    {
+     "size": 11,
+     "pad": 0
+    }
+   ],
+   [
+    596,
+    814,
+    626,
+    828,
+    "No",
+    "dialog",
+    "c",
+    {
+     "size": 11,
+     "pad": 0
+    }
+   ],
+   [
+    184,
+    819,
+    214,
+    833,
+    "No",
+    "dialog",
+    "c",
+    {
+     "size": 11,
+     "pad": 0
+    }
+   ],
+   [
+    184,
+    971,
+    214,
+    985,
+    "No",
+    "dialog",
+    "c",
+    {
+     "size": 11,
+     "pad": 0
+    }
+   ],
+   [
+    272,
+    255,
+    306,
+    269,
+    "Cancel",
+    "dialog",
+    "c",
+    {
+     "size": 11,
+     "pad": 0
+    }
+   ],
+   [
+    125,
+    52,
+    156,
+    64,
+    "Cancel",
+    "dialog",
+    "c",
+    {
+     "size": 11,
+     "pad": 0
+    }
+   ],
+   [
+    125,
+    76,
+    156,
+    88,
+    "Delete",
+    "grey",
+    "c",
+    {
+     "size": 11,
+     "pad": 0
+    }
+   ],
+   [
+    254,
+    37,
+    284,
+    48,
+    "Cancel",
+    "dialog",
+    "c",
+    {
+     "size": 11,
+     "pad": 0
+    }
+   ],
+   [
+    285,
+    108,
+    316,
+    120,
+    "Cancel",
+    "dialog",
+    "c",
+    {
+     "size": 11,
+     "pad": 0
+    }
+   ],
+   [
+    478,
+    24,
+    700,
+    62,
+    "Quit the lesson and\nreturn to the menu?",
+    "dialog",
+    "c",
+    {
+     "size": 15,
+     "pad": 4
+    }
+   ],
+   [
+    470,
+    166,
+    696,
+    203,
+    "Save data with this name exists.\nOverwrite it?",
+    "dialog",
+    "c",
+    {
+     "size": 15,
+     "pad": 4
+    }
+   ],
+   [
+    468,
+    766,
+    694,
+    792,
+    "Start the game now?",
+    "dialog",
+    "c",
+    {
+     "size": 15,
+     "pad": 4
+    }
+   ],
+   [
+    8,
+    168,
+    230,
+    190,
+    "Really delete this data?",
+    "dialog",
+    "c",
+    {
+     "size": 15,
+     "pad": 4
+    }
+   ],
+   [
+    8,
+    304,
+    330,
+    340,
+    "The memory card (PS2) is not formatted.\nFormat it?",
+    "dialog",
+    "c",
+    {
+     "size": 15,
+     "pad": 4
+    }
+   ],
+   [
+    8,
+    766,
+    330,
+    800,
+    "No data for this game.\nCreate new data?",
+    "dialog",
+    "c",
+    {
+     "size": 15,
+     "pad": 4
+    }
+   ],
+   [
+    8,
+    874,
+    330,
+    956,
+    "The memory card (PS2) used at the start\nis not in MEMORY CARD slot 1. Game data\nwill not be saved like this. Is that OK?\n(Choose No to check again.)",
+    "dialog",
+    "l",
+    {
+     "size": 15,
+     "pad": 4
+    }
+   ],
+   [
+    355,
+    242,
+    389,
+    257,
+    "Delete",
+    "dialog",
+    "c",
+    {
+     "size": 12,
+     "pad": 0
+    }
+   ],
+   [
+    394,
+    242,
+    428,
+    257,
+    "Delete",
+    "dialog",
+    "c",
+    {
+     "size": 12,
+     "pad": 0
+    }
+   ]
+  ],
+  "size": 15,
+  "pad": 5
+ },
+ "ET_Q/ET0Q000": {
+  "style": "white",
+  "size": 26,
+  "boxes": [
+   [
+    100,
+    28,
+    600,
+    98,
+    "There is no memory card (PS2)\nin MEMORY CARD slot 1.",
+    "white",
+    "l",
+    {
+     "fill": [
+      153,
+      0,
+      0,
+      255
+     ],
+     "edge": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "valign": "t"
+    }
+   ],
+   [
+    100,
+    98,
+    600,
+    368,
+    "To save data in this game, you need a\nmemory card (PS2) with at least\n68 KB of free space. If you start now,\nyour game data cannot be saved.\nStart anyway?\n(Choose No to check again.)",
+    "white",
+    "l",
+    {
+     "valign": "t"
+    }
+   ],
+   [
+    210,
+    372,
+    310,
+    414,
+    "Yes",
+    "white",
+    "c"
+   ],
+   [
+    325,
+    372,
+    440,
+    414,
+    "No",
+    "white",
+    "c"
+   ]
+  ]
+ },
+ "ET_Q/ET0Q001": {
+  "style": "white",
+  "size": 26,
+  "boxes": [
+   [
+    100,
+    34,
+    600,
+    104,
+    "Not enough free space on\nthe memory card (PS2).",
+    "white",
+    "l",
+    {
+     "fill": [
+      153,
+      0,
+      0,
+      255
+     ],
+     "edge": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "valign": "t"
+    }
+   ],
+   [
+    100,
+    104,
+    600,
+    368,
+    "To save data in this game, you need a\nmemory card (PS2) with at least\n68 KB of free space. If you start now,\nyour game data cannot be saved.\nStart anyway?\n(Choose No to check again.)",
+    "white",
+    "l",
+    {
+     "valign": "t"
+    }
+   ],
+   [
+    210,
+    372,
+    310,
+    414,
+    "Yes",
+    "white",
+    "c"
+   ],
+   [
+    325,
+    372,
+    440,
+    414,
+    "No",
+    "white",
+    "c"
+   ]
+  ]
+ },
+ "ET_S/ET2S002": {
+  "crop": [
+   0,
+   440,
+   640,
+   600
+  ],
+  "boxes": [
+   [
+    224,
+    446,
+    322,
+    464,
+    "TV Tokyo",
+    "copy",
+    "c",
+    {
+     "erase": "inpaint",
+     "pad": 2,
+     "vpad": 1,
+     "size": 15
+    }
+   ],
+   [
+    392,
+    418,
+    606,
+    438,
+    "Translation by shadwolf-labs",
+    "copy",
+    "r",
+    {
+     "erase": "none",
+     "pad": 6,
+     "vpad": 1,
+     "size": 15
+    }
+   ],
+   [
+    0,
+    480,
+    128,
+    514,
+    "New Player",
+    "menu",
+    "c",
+    {
+     "pad": 4,
+     "vpad": 3,
+     "from": [
+      486,
+      342
+     ]
+    }
+   ],
+   [
+    128,
+    480,
+    256,
+    514,
+    "New Player",
+    "menu_hi",
+    "c",
+    {
+     "pad": 4,
+     "vpad": 3,
+     "from": [
+      486,
+      342
+     ]
+    }
+   ],
+   [
+    256,
+    480,
+    384,
+    514,
+    "New Player",
+    "menu_press",
+    "c",
+    {
+     "pad": 4,
+     "vpad": 3,
+     "from": [
+      486,
+      342
+     ]
+    }
+   ],
+   [
+    384,
+    480,
+    456,
+    514,
+    "Quit",
+    "menu",
+    "c",
+    {
+     "pad": 4,
+     "vpad": 3,
+     "from": [
+      517,
+      409
+     ]
+    }
+   ],
+   [
+    456,
+    480,
+    528,
+    514,
+    "Quit",
+    "menu_hi",
+    "c",
+    {
+     "pad": 4,
+     "vpad": 3,
+     "from": [
+      517,
+      409
+     ]
+    }
+   ],
+   [
+    528,
+    480,
+    596,
+    514,
+    "Quit",
+    "menu_press",
+    "c",
+    {
+     "pad": 4,
+     "vpad": 3,
+     "from": [
+      517,
+      409
+     ]
+    }
+   ],
+   [
+    0,
+    520,
+    184,
+    554,
+    "Load Data",
+    "menu",
+    "c",
+    {
+     "pad": 4,
+     "vpad": 3,
+     "from": [
+      456,
+      374
+     ]
+    }
+   ],
+   [
+    184,
+    520,
+    368,
+    554,
+    "Load Data",
+    "menu_hi",
+    "c",
+    {
+     "pad": 4,
+     "vpad": 3,
+     "from": [
+      456,
+      374
+     ]
+    }
+   ],
+   [
+    368,
+    520,
+    552,
+    554,
+    "Load Data",
+    "menu_press",
+    "c",
+    {
+     "pad": 4,
+     "vpad": 3,
+     "from": [
+      456,
+      374
+     ]
+    }
+   ],
+   [
+    0,
+    560,
+    184,
+    594,
+    "Load Data",
+    "menu_grey",
+    "c",
+    {
+     "pad": 4,
+     "vpad": 3,
+     "from": [
+      456,
+      374
+     ]
+    }
+   ]
+  ]
+ },
+ "ET_S/ET3S003": {
+  "style": "white",
+  "crop": [
+   0,
+   0,
+   760,
+   330
+  ],
+  "boxes": [
+   [
+    258,
+    0,
+    502,
+    24,
+    "Typing Basics",
+    "white",
+    "l",
+    {
+     "size": 20,
+     "pad": 2,
+     "vpad": 1
+    }
+   ],
+   [
+    502,
+    0,
+    720,
+    24,
+    "Eva Shooting Practice",
+    "white",
+    "l",
+    {
+     "size": 20,
+     "pad": 2,
+     "vpad": 1
+    }
+   ],
+   [
+    258,
+    24,
+    505,
+    48,
+    "Stop the Runaway JA",
+    "white",
+    "l",
+    {
+     "size": 20,
+     "pad": 2,
+     "vpad": 1
+    }
+   ],
+   [
+    508,
+    24,
+    597,
+    48,
+    "Bonus",
+    "white",
+    "l",
+    {
+     "size": 20,
+     "pad": 2,
+     "vpad": 1
+    }
+   ],
+   [
+    0,
+    50,
+    232,
+    104,
+    "Pilot Unit-02 and leap\nfrom ship to ship",
+    "white",
+    "c",
+    {
+     "size": 20,
+     "pad": 2,
+     "vpad": 1
+    }
+   ],
+   [
+    233,
+    50,
+    464,
+    104,
+    "Shinji and Asuka's\nintensive dance training",
+    "white",
+    "c",
+    {
+     "size": 20,
+     "pad": 2,
+     "vpad": 1
+    }
+   ],
+   [
+    466,
+    50,
+    696,
+    104,
+    "Save the MAGI from\nthe invading Angel",
+    "white",
+    "c",
+    {
+     "size": 20,
+     "pad": 2,
+     "vpad": 1
+    }
+   ],
+   [
+    250,
+    208,
+    630,
+    322,
+    "{#f8b810}LESSON{#} button: start\nthat lesson.\n{#f8b810}info{#} button: a short\ndescription of the lesson.",
+    "white",
+    "l",
+    {
+     "size": 22,
+     "pad": 4
+    }
+   ],
+   [
+    0,
+    279,
+    248,
+    322,
+    "To play this lesson you need\nthe CD-ROM of \"Neon Genesis\nEvangelion: Typing Project E\".",
+    "white",
+    "c",
+    {
+     "size": 13,
+     "pad": 2,
+     "fill": [
+      248,
+      184,
+      16,
+      255
+     ],
+     "vpad": 0
+    }
+   ]
+  ]
+ },
+ "ET_S/ET3S002": {
+  "crop": [
+   0,
+   160,
+   390,
+   350
+  ],
+  "boxes": [
+   [
+    325,
+    174,
+    378,
+    201,
+    "Back",
+    "back_dim",
+    "c",
+    {
+     "size": 24,
+     "pad": 1,
+     "vpad": 1,
+     "bg": [
+      248,
+      248,
+      104,
+      255
+     ]
+    }
+   ],
+   [
+    325,
+    214,
+    378,
+    241,
+    "Back",
+    "back_dim",
+    "c",
+    {
+     "size": 24,
+     "pad": 1,
+     "vpad": 1,
+     "bg": [
+      248,
+      248,
+      104,
+      255
+     ]
+    }
+   ],
+   [
+    132,
+    269,
+    228,
+    293,
+    "Total Score",
+    "blue_hi",
+    "c",
+    {
+     "size": 17,
+     "pad": 1,
+     "vpad": 1,
+     "bg": [
+      88,
+      192,
+      248,
+      255
+     ]
+    }
+   ],
+   [
+    237,
+    269,
+    331,
+    293,
+    "Total Score",
+    "blue_hi",
+    "c",
+    {
+     "size": 17,
+     "pad": 1,
+     "vpad": 1,
+     "bg": [
+      88,
+      192,
+      248,
+      255
+     ]
+    }
+   ],
+   [
+    5,
+    284,
+    100,
+    309,
+    "Key Score",
+    "blue_hi",
+    "c",
+    {
+     "size": 17,
+     "pad": 1,
+     "vpad": 1,
+     "bg": [
+      88,
+      192,
+      248,
+      255
+     ]
+    }
+   ],
+   [
+    5,
+    316,
+    100,
+    341,
+    "Key Score",
+    "blue_hi",
+    "c",
+    {
+     "size": 17,
+     "pad": 1,
+     "vpad": 1,
+     "bg": [
+      88,
+      192,
+      248,
+      255
+     ]
+    }
+   ]
+  ]
+ },
+ "ET_S/ET3S001": {
+  "crop": [
+   120,
+   460,
+   640,
+   552
+  ],
+  "boxes": [
+   [
+    139,
+    496,
+    237,
+    524,
+    "Total Score",
+    "blue",
+    "c",
+    {
+     "size": 17,
+     "pad": 1,
+     "vpad": 1,
+     "bg": [
+      16,
+      120,
+      248,
+      255
+     ]
+    }
+   ],
+   [
+    403,
+    496,
+    503,
+    524,
+    "Key Score",
+    "blue",
+    "c",
+    {
+     "size": 17,
+     "pad": 1,
+     "vpad": 1,
+     "bg": [
+      16,
+      120,
+      248,
+      255
+     ]
+    }
+   ],
+   [
+    551,
+    483,
+    611,
+    515,
+    "Back",
+    "back",
+    "c",
+    {
+     "size": 24,
+     "pad": 1,
+     "vpad": 1,
+     "bg": [
+      248,
+      248,
+      16,
+      255
+     ]
+    }
+   ]
+  ]
+ },
+ "ET_S/ET8S003": {
+  "_table": "0x1C05B8",
+  "crop": [
+   0,
+   0,
+   320,
+   200
+  ],
+  "boxes": [
+   [
+    24,
+    0,
+    296,
+    48,
+    "Pilot Eva Unit-01 and stop\nthe runaway JA",
+    "white",
+    "l",
+    {
+     "size": 20,
+     "pad": 2,
+     "vpad": 1,
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ],
+     "valign": "t"
+    }
+   ],
+   [
+    0,
+    48,
+    312,
+    96,
+    "Each mistype widens the gap\nbetween the Eva and JA",
+    "white",
+    "l",
+    {
+     "size": 20,
+     "pad": 2,
+     "vpad": 1,
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ],
+     "valign": "t"
+    }
+   ],
+   [
+    0,
+    96,
+    296,
+    168,
+    "Make too many mistakes and\nyou can no longer catch up\nwith JA",
+    "white",
+    "l",
+    {
+     "size": 20,
+     "pad": 2,
+     "vpad": 1,
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ],
+     "valign": "t"
+    }
+   ],
+   [
+    0,
+    168,
+    168,
+    192,
+    "No time limit",
+    "white",
+    "l",
+    {
+     "size": 20,
+     "pad": 2,
+     "vpad": 1,
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ],
+     "valign": "t"
+    }
+   ]
+  ]
+ },
+ "ET_S/ET8S004": {
+  "_table": "0x1C0678",
+  "crop": [
+   0,
+   0,
+   320,
+   240
+  ],
+  "boxes": [
+   [
+    24,
+    0,
+    312,
+    48,
+    "Target practice in an Eva\nagainst an Angel",
+    "white",
+    "l",
+    {
+     "size": 20,
+     "pad": 2,
+     "vpad": 1,
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ],
+     "valign": "t"
+    }
+   ],
+   [
+    0,
+    48,
+    232,
+    72,
+    "A time limit for each word",
+    "white",
+    "l",
+    {
+     "size": 20,
+     "pad": 2,
+     "vpad": 1,
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ],
+     "valign": "t"
+    }
+   ],
+   [
+    0,
+    72,
+    288,
+    120,
+    "Mistypes within the time\nlimit are allowed",
+    "white",
+    "l",
+    {
+     "size": 20,
+     "pad": 2,
+     "vpad": 1,
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ],
+     "valign": "t"
+    }
+   ],
+   [
+    0,
+    120,
+    312,
+    192,
+    "If you don't finish typing in\ntime, the Angel attacks",
+    "white",
+    "l",
+    {
+     "size": 20,
+     "pad": 2,
+     "vpad": 1,
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ],
+     "valign": "t"
+    }
+   ],
+   [
+    0,
+    192,
+    312,
+    240,
+    "After 5 hits the Eva can't move\nand the training ends",
+    "white",
+    "l",
+    {
+     "size": 20,
+     "pad": 2,
+     "vpad": 1,
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ],
+     "valign": "t"
+    }
+   ]
+  ]
+ },
+ "ET_S/ET8S005": {
+  "_table": "0x1C0760",
+  "crop": [
+   0,
+   0,
+   320,
+   170
+  ],
+  "boxes": [
+   [
+    24,
+    0,
+    312,
+    48,
+    "Pilot Unit-02 and leap from\nship to ship to dodge the Angel",
+    "white",
+    "l",
+    {
+     "size": 20,
+     "pad": 2,
+     "vpad": 1,
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ],
+     "valign": "t"
+    }
+   ],
+   [
+    0,
+    48,
+    232,
+    72,
+    "A time limit for each word",
+    "white",
+    "l",
+    {
+     "size": 20,
+     "pad": 2,
+     "vpad": 1,
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ],
+     "valign": "t"
+    }
+   ],
+   [
+    0,
+    72,
+    312,
+    120,
+    "Mistype or run out of time\nand the Angel attacks",
+    "white",
+    "l",
+    {
+     "size": 20,
+     "pad": 2,
+     "vpad": 1,
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ],
+     "valign": "t"
+    }
+   ],
+   [
+    0,
+    120,
+    312,
+    168,
+    "After 6 hits the Eva can't move\nand it's over",
+    "white",
+    "l",
+    {
+     "size": 20,
+     "pad": 2,
+     "vpad": 1,
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ],
+     "valign": "t"
+    }
+   ]
+  ]
+ },
+ "ET_S/ET8S006": {
+  "_table": "0x1C0820",
+  "crop": [
+   0,
+   0,
+   320,
+   340
+  ],
+  "boxes": [
+   [
+    0,
+    0,
+    288,
+    48,
+    "Shinji and Asuka's intensive\ndance training",
+    "white",
+    "l",
+    {
+     "size": 20,
+     "pad": 2,
+     "vpad": 1,
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ],
+     "valign": "t"
+    }
+   ],
+   [
+    0,
+    48,
+    216,
+    72,
+    "2 minutes in all",
+    "white",
+    "l",
+    {
+     "size": 20,
+     "pad": 2,
+     "vpad": 1,
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ],
+     "valign": "t"
+    }
+   ],
+   [
+    0,
+    72,
+    288,
+    120,
+    "Type the words in the order\nthey appear on screen",
+    "white",
+    "l",
+    {
+     "size": 20,
+     "pad": 2,
+     "vpad": 1,
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ],
+     "valign": "t"
+    }
+   ],
+   [
+    0,
+    120,
+    288,
+    168,
+    "While a word is on screen,\nmistypes are allowed",
+    "white",
+    "l",
+    {
+     "size": 20,
+     "pad": 2,
+     "vpad": 1,
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ],
+     "valign": "t"
+    }
+   ],
+   [
+    0,
+    168,
+    288,
+    240,
+    "If a word leaves the screen\nbefore you finish typing it,\nit counts as a miss",
+    "white",
+    "l",
+    {
+     "size": 20,
+     "pad": 2,
+     "vpad": 1,
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ],
+     "valign": "t"
+    }
+   ],
+   [
+    0,
+    240,
+    280,
+    288,
+    "Press {#f8b810}Enter/Return{#} to\nconfirm your answer",
+    "white",
+    "l",
+    {
+     "size": 20,
+     "pad": 2,
+     "vpad": 1,
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ],
+     "valign": "t"
+    }
+   ],
+   [
+    0,
+    288,
+    288,
+    336,
+    "Fix mistakes with the\n{#f8b810}Back space{#} or {#f8b810}Esc{#} key",
+    "white",
+    "l",
+    {
+     "size": 20,
+     "pad": 2,
+     "vpad": 1,
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ],
+     "valign": "t"
+    }
+   ]
+  ]
+ },
+ "ET_S/ET8S007": {
+  "_table": "0x1C0970",
+  "crop": [
+   0,
+   0,
+   330,
+   330
+  ],
+  "boxes": [
+   [
+    24,
+    0,
+    264,
+    48,
+    "Save the MAGI as the\nAngel takes them over",
+    "white",
+    "l",
+    {
+     "size": 20,
+     "pad": 2,
+     "vpad": 1,
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ],
+     "valign": "t"
+    }
+   ],
+   [
+    0,
+    48,
+    216,
+    72,
+    "2 minutes in all",
+    "white",
+    "l",
+    {
+     "size": 20,
+     "pad": 2,
+     "vpad": 1,
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ],
+     "valign": "t"
+    }
+   ],
+   [
+    0,
+    72,
+    264,
+    120,
+    "Each level's quota is set like\na typing exam grade",
+    "white",
+    "l",
+    {
+     "size": 20,
+     "pad": 2,
+     "vpad": 1,
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ],
+     "valign": "t"
+    }
+   ],
+   [
+    0,
+    120,
+    328,
+    184,
+    "- Level 1 - Grade 3: 70 characters\n- Level 2 - Grade 2: 100 characters\n- Level 3 - Grade 1: 160 characters",
+    "white",
+    "l",
+    {
+     "size": 20,
+     "pad": 2,
+     "vpad": 1,
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ],
+     "valign": "t"
+    }
+   ],
+   [
+    0,
+    184,
+    248,
+    208,
+    "Type that many to clear it",
+    "white",
+    "l",
+    {
+     "size": 20,
+     "pad": 2,
+     "vpad": 1,
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ],
+     "valign": "t"
+    }
+   ],
+   [
+    0,
+    208,
+    280,
+    256,
+    "Press {#f8b810}Enter/Return{#} to\nconfirm your answer",
+    "white",
+    "l",
+    {
+     "size": 20,
+     "pad": 2,
+     "vpad": 1,
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ],
+     "valign": "t"
+    }
+   ],
+   [
+    0,
+    256,
+    288,
+    304,
+    "Fix mistakes with the\n{#f8b810}Back space{#} or {#f8b810}Esc{#} key",
+    "white",
+    "l",
+    {
+     "size": 20,
+     "pad": 2,
+     "vpad": 1,
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ],
+     "valign": "t"
+    }
+   ],
+   [
+    0,
+    304,
+    288,
+    328,
+    "No penalty for mistypes",
+    "white",
+    "l",
+    {
+     "size": 20,
+     "pad": 2,
+     "vpad": 1,
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ],
+     "valign": "t"
+    }
+   ]
+  ]
+ },
+ "ET_S/ET8S008": {
+  "_table": "0x1C0AD0",
+  "crop": [
+   0,
+   0,
+   340,
+   270
+  ],
+  "boxes": [
+   [
+    96,
+    0,
+    198,
+    24,
+    "Bonus",
+    "white",
+    "l",
+    {
+     "size": 20,
+     "pad": 2,
+     "vpad": 1,
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ],
+     "valign": "t"
+    }
+   ],
+   [
+    0,
+    24,
+    304,
+    72,
+    "A time limit for each word\nand for the whole game",
+    "white",
+    "l",
+    {
+     "size": 20,
+     "pad": 2,
+     "vpad": 1,
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ],
+     "valign": "t"
+    }
+   ],
+   [
+    0,
+    72,
+    312,
+    120,
+    "Each word typed right\nchanges the background",
+    "white",
+    "l",
+    {
+     "size": 20,
+     "pad": 2,
+     "vpad": 1,
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ],
+     "valign": "t"
+    }
+   ],
+   [
+    0,
+    120,
+    312,
+    168,
+    "Run out of time: a miss, and\nthe background changes back",
+    "white",
+    "l",
+    {
+     "size": 20,
+     "pad": 2,
+     "vpad": 1,
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ],
+     "valign": "t"
+    }
+   ],
+   [
+    0,
+    168,
+    312,
+    216,
+    "Press {#f8b810}Enter/Return{#} to\nconfirm your answer",
+    "white",
+    "l",
+    {
+     "size": 20,
+     "pad": 2,
+     "vpad": 1,
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ],
+     "valign": "t"
+    }
+   ],
+   [
+    0,
+    216,
+    312,
+    264,
+    "Fix mistakes with the\n{#f8b810}Back space{#} or {#f8b810}Esc{#} key",
+    "white",
+    "l",
+    {
+     "size": 20,
+     "pad": 2,
+     "vpad": 1,
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ],
+     "valign": "t"
+    }
+   ]
+  ]
+ },
+ "ET_S/ET8S001": {
+  "crop": [
+   480,
+   400,
+   640,
+   680
+  ],
+  "boxes": [
+   [
+    540,
+    421,
+    606,
+    451,
+    "Menu",
+    "menubtn",
+    "c",
+    {
+     "size": 17,
+     "pad": 2,
+     "vpad": 2,
+     "bg": [
+      247,
+      24,
+      24,
+      255
+     ]
+    }
+   ],
+   [
+    549,
+    566,
+    612,
+    595,
+    "Menu",
+    "menubtn",
+    "c",
+    {
+     "size": 17,
+     "pad": 2,
+     "vpad": 2,
+     "bg": [
+      247,
+      152,
+      151,
+      255
+     ]
+    }
+   ],
+   [
+    549,
+    606,
+    612,
+    635,
+    "Menu",
+    "menubtn",
+    "c",
+    {
+     "size": 17,
+     "pad": 2,
+     "vpad": 2,
+     "bg": [
+      247,
+      152,
+      151,
+      255
+     ]
+    }
+   ],
+   [
+    500,
+    629,
+    569,
+    659,
+    "Menu",
+    "menubtn",
+    "c",
+    {
+     "size": 17,
+     "pad": 2,
+     "vpad": 2,
+     "bg": [
+      247,
+      24,
+      24,
+      255
+     ],
+     "clip": [
+      498,
+      627,
+      544,
+      662
+     ]
+    }
+   ]
+  ]
+ },
+ "ET_S/ET5S002": {
+  "crop": [
+   0,
+   50,
+   170,
+   450
+  ],
+  "boxes": [
+   [
+    10,
+    63,
+    131,
+    97,
+    "Input Setup",
+    "back",
+    "c",
+    {
+     "erase": "dark",
+     "size": 18
+    }
+   ],
+   [
+    10,
+    127,
+    131,
+    161,
+    "Romaji Chart",
+    "back",
+    "c",
+    {
+     "erase": "dark",
+     "size": 18
+    }
+   ],
+   [
+    10,
+    191,
+    131,
+    225,
+    "Sound On/Off",
+    "back",
+    "c",
+    {
+     "erase": "dark",
+     "size": 18
+    }
+   ],
+   [
+    68,
+    405,
+    131,
+    435,
+    "Menu",
+    "menubtn",
+    "c",
+    {
+     "erase": "light",
+     "size": 18
+    }
+   ]
+  ]
+ },
+ "ET_S/ET6S001": {
+  "crop": [
+   0,
+   0,
+   640,
+   522
+  ],
+  "boxes": [
+   [
+    12,
+    7,
+    192,
+    35,
+    "Total Score",
+    "white",
+    "c",
+    {
+     "bg": [
+      16,
+      48,
+      120,
+      255
+     ],
+     "size": 22
+    }
+   ],
+   [
+    332,
+    315,
+    446,
+    335,
+    "Total Score",
+    "white",
+    "l",
+    {
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ],
+     "size": 15,
+     "pad": 1,
+     "vpad": 1
+    }
+   ],
+   [
+    44,
+    428,
+    93,
+    453,
+    "CODE",
+    "yellow",
+    "l",
+    {
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ],
+     "size": 17,
+     "pad": 1,
+     "vpad": 1
+    }
+   ],
+   [
+    540,
+    429,
+    606,
+    457,
+    "Menu",
+    "menubtn",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 20
+    }
+   ],
+   [
+    5,
+    486,
+    68,
+    514,
+    "Menu",
+    "menubtn",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 20
+    }
+   ],
+   [
+    76,
+    486,
+    141,
+    514,
+    "Menu",
+    "menubtn",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 20
+    }
+   ]
+  ]
+ },
+ "ET_S/ET7S001": {
+  "crop": [
+   0,
+   0,
+   640,
+   480
+  ],
+  "boxes": [
+   [
+    408,
+    7,
+    602,
+    34,
+    "Key Score",
+    "white",
+    "c",
+    {
+     "bg": [
+      16,
+      48,
+      120,
+      255
+     ],
+     "size": 22
+    }
+   ],
+   [
+    52,
+    21,
+    168,
+    44,
+    "By Key",
+    "tab_dim",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 18
+    }
+   ],
+   [
+    200,
+    21,
+    298,
+    46,
+    "By Finger",
+    "back",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 18
+    }
+   ],
+   [
+    146,
+    82,
+    172,
+    108,
+    "",
+    "white",
+    "l",
+    {
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ]
+    }
+   ],
+   [
+    74,
+    82,
+    148,
+    108,
+    "Index",
+    "white",
+    "l",
+    {
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ],
+     "size": 19,
+     "pad": 1,
+     "vpad": 1
+    }
+   ],
+   [
+    224,
+    82,
+    312,
+    108,
+    "Middle",
+    "white",
+    "l",
+    {
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ],
+     "size": 19,
+     "pad": 1,
+     "vpad": 1
+    }
+   ],
+   [
+    366,
+    82,
+    456,
+    108,
+    "Ring",
+    "white",
+    "l",
+    {
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ],
+     "size": 19,
+     "pad": 1,
+     "vpad": 1
+    }
+   ],
+   [
+    509,
+    82,
+    598,
+    108,
+    "Little",
+    "white",
+    "l",
+    {
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ],
+     "size": 19,
+     "pad": 1,
+     "vpad": 1
+    }
+   ],
+   [
+    21,
+    437,
+    117,
+    467,
+    "By Key",
+    "back",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 19
+    }
+   ],
+   [
+    132,
+    437,
+    228,
+    467,
+    "By Finger",
+    "back",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 19
+    }
+   ],
+   [
+    540,
+    429,
+    606,
+    458,
+    "Menu",
+    "menubtn",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 20
+    }
+   ]
+  ]
+ },
+ "ET_S/ET5S001": {
+  "crop": [
+   0,
+   0,
+   560,
+   180
+  ],
+  "boxes": [
+   [
+    2,
+    8,
+    125,
+    40,
+    "Input Setup",
+    "opt_y1",
+    "c",
+    {
+     "erase": "dark",
+     "size": 18
+    }
+   ],
+   [
+    2,
+    58,
+    125,
+    90,
+    "Romaji Chart",
+    "opt_y1",
+    "c",
+    {
+     "erase": "dark",
+     "size": 18
+    }
+   ],
+   [
+    2,
+    106,
+    125,
+    138,
+    "Sound On/Off",
+    "opt_y1",
+    "c",
+    {
+     "erase": "dark",
+     "size": 18
+    }
+   ],
+   [
+    130,
+    8,
+    253,
+    40,
+    "Input Setup",
+    "opt_y2",
+    "c",
+    {
+     "erase": "dark",
+     "size": 18
+    }
+   ],
+   [
+    130,
+    58,
+    253,
+    90,
+    "Romaji Chart",
+    "opt_y2",
+    "c",
+    {
+     "erase": "dark",
+     "size": 18
+    }
+   ],
+   [
+    130,
+    106,
+    253,
+    138,
+    "Sound On/Off",
+    "opt_y2",
+    "c",
+    {
+     "erase": "dark",
+     "size": 18
+    }
+   ],
+   [
+    3,
+    149,
+    84,
+    170,
+    "Cancel",
+    "menubtn",
+    "c",
+    {
+     "erase": "light",
+     "size": 18
+    }
+   ],
+   [
+    91,
+    149,
+    172,
+    170,
+    "Cancel",
+    "menubtn",
+    "c",
+    {
+     "erase": "light",
+     "size": 18
+    }
+   ],
+   [
+    261,
+    6,
+    323,
+    37,
+    "Menu",
+    "menubtn",
+    "c",
+    {
+     "erase": "light",
+     "size": 18
+    }
+   ],
+   [
+    261,
+    46,
+    323,
+    77,
+    "Menu",
+    "menubtn",
+    "c",
+    {
+     "erase": "light",
+     "size": 18
+    }
+   ],
+   [
+    333,
+    4,
+    403,
+    30,
+    "Kunrei",
+    "btn_blue",
+    "c",
+    {
+     "erase": "light",
+     "size": 18
+    }
+   ],
+   [
+    413,
+    4,
+    483,
+    30,
+    "Kunrei",
+    "opt_cyan",
+    "c",
+    {
+     "erase": "light",
+     "size": 18
+    }
+   ],
+   [
+    333,
+    36,
+    403,
+    62,
+    "Hepburn",
+    "btn_blue",
+    "c",
+    {
+     "erase": "light",
+     "size": 18
+    }
+   ],
+   [
+    413,
+    36,
+    483,
+    62,
+    "Hepburn",
+    "opt_cyan",
+    "c",
+    {
+     "erase": "light",
+     "size": 18
+    }
+   ],
+   [
+    333,
+    68,
+    403,
+    94,
+    "Page 1",
+    "btn_blue",
+    "c",
+    {
+     "erase": "light",
+     "size": 18
+    }
+   ],
+   [
+    413,
+    68,
+    483,
+    94,
+    "Page 1",
+    "btn_dkblue",
+    "c",
+    {
+     "erase": "dark",
+     "size": 18
+    }
+   ],
+   [
+    333,
+    100,
+    403,
+    126,
+    "Page 2",
+    "btn_blue",
+    "c",
+    {
+     "erase": "light",
+     "size": 18
+    }
+   ],
+   [
+    413,
+    100,
+    483,
+    126,
+    "Page 2",
+    "btn_dkblue",
+    "c",
+    {
+     "erase": "dark",
+     "size": 18
+    }
+   ]
+  ]
+ },
+ "ET_M/ET1M001": {
+  "crop": [
+   0,
+   0,
+   680,
+   730
+  ],
+  "boxes": [
+   [
+    29,
+    64,
+    108,
+    80,
+    "Typed",
+    "white",
+    "l",
+    {
+     "size": 15,
+     "pad": 1,
+     "vpad": 1,
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ]
+    }
+   ],
+   [
+    152,
+    64,
+    168,
+    80,
+    "",
+    "white",
+    "l",
+    {
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ]
+    }
+   ],
+   [
+    29,
+    96,
+    108,
+    112,
+    "Misses",
+    "white",
+    "l",
+    {
+     "size": 15,
+     "pad": 1,
+     "vpad": 1,
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ]
+    }
+   ],
+   [
+    152,
+    96,
+    168,
+    112,
+    "",
+    "white",
+    "l",
+    {
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ]
+    }
+   ],
+   [
+    29,
+    128,
+    61,
+    144,
+    "Time",
+    "white",
+    "l",
+    {
+     "size": 15,
+     "pad": 1,
+     "vpad": 1,
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ]
+    }
+   ],
+   [
+    29,
+    160,
+    77,
+    176,
+    "Accuracy",
+    "white",
+    "l",
+    {
+     "size": 15,
+     "pad": 1,
+     "vpad": 1,
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ]
+    }
+   ],
+   [
+    534,
+    429,
+    593,
+    458,
+    "Quit",
+    "menubtn",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 20
+    }
+   ],
+   [
+    157,
+    644,
+    216,
+    674,
+    "Quit",
+    "menubtn",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 20
+    }
+   ],
+   [
+    157,
+    685,
+    216,
+    715,
+    "Quit",
+    "menubtn",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 20
+    }
+   ],
+   [
+    222,
+    640,
+    455,
+    691,
+    "{#e87878}L{#}{#f08c82}E{#}{#f8c860}C{#}{#f8e673}T{#}{#f8f878}U{#}{#c0f878}R{#}{#88f870}E{#}",
+    "plain",
+    "c",
+    {
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ],
+     "pad": 2,
+     "vpad": 2
+    }
+   ],
+   [
+    455,
+    640,
+    545,
+    691,
+    "{#70e090}S{#}{#78c8aa}T{#}{#78aabe}A{#}{#788cdc}R{#}{#7878f8}T{#}",
+    "plain",
+    "c",
+    {
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ],
+     "pad": 2,
+     "vpad": 2
+    }
+   ],
+   [
+    545,
+    640,
+    643,
+    691,
+    "{#70e090}E{#}{#78c0b0}N{#}{#7890e8}D{#}",
+    "plain",
+    "c",
+    {
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ],
+     "pad": 2,
+     "vpad": 2
+    }
+   ],
+   [
+    264,
+    695,
+    368,
+    721,
+    "Index",
+    "white",
+    "l",
+    {
+     "size": 16,
+     "pad": 1,
+     "vpad": 1,
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ]
+    }
+   ],
+   [
+    406,
+    695,
+    465,
+    721,
+    "Middle",
+    "white",
+    "l",
+    {
+     "size": 16,
+     "pad": 1,
+     "vpad": 1,
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ]
+    }
+   ],
+   [
+    503,
+    695,
+    561,
+    721,
+    "Ring",
+    "white",
+    "l",
+    {
+     "size": 16,
+     "pad": 1,
+     "vpad": 1,
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ]
+    }
+   ],
+   [
+    600,
+    695,
+    656,
+    721,
+    "Little",
+    "white",
+    "l",
+    {
+     "size": 16,
+     "pad": 1,
+     "vpad": 1,
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ]
+    }
+   ]
+  ]
+ },
+ "ET_M/ET1M003": {
+  "crop": [
+   0,
+   0,
+   640,
+   600
+  ],
+  "boxes": [
+   [
+    13,
+    9,
+    192,
+    36,
+    "Results Report",
+    "white",
+    "c",
+    {
+     "bg": [
+      16,
+      56,
+      120,
+      255
+     ],
+     "size": 22
+    }
+   ],
+   [
+    58,
+    90,
+    166,
+    120,
+    "Total Typed",
+    "white",
+    "l",
+    {
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ],
+     "pad": 1,
+     "vpad": 1,
+     "size": 20
+    }
+   ],
+   [
+    252,
+    108,
+    292,
+    146,
+    "",
+    "white",
+    "l",
+    {
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ]
+    }
+   ],
+   [
+    58,
+    178,
+    176,
+    207,
+    "Mistypes",
+    "white",
+    "l",
+    {
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ],
+     "pad": 1,
+     "vpad": 1,
+     "size": 20
+    }
+   ],
+   [
+    252,
+    195,
+    292,
+    233,
+    "",
+    "white",
+    "l",
+    {
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ]
+    }
+   ],
+   [
+    45,
+    250,
+    142,
+    280,
+    "Time Taken",
+    "white",
+    "l",
+    {
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ],
+     "pad": 1,
+     "vpad": 1,
+     "size": 19
+    }
+   ],
+   [
+    340,
+    83,
+    580,
+    117,
+    "Worst 5 Keys",
+    "dialog",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 24
+    }
+   ],
+   [
+    312,
+    433,
+    379,
+    463,
+    "Next",
+    "btn_blue",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 20
+    }
+   ],
+   [
+    423,
+    433,
+    507,
+    463,
+    "Retry",
+    "btn_blue",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 20
+    }
+   ],
+   [
+    549,
+    433,
+    619,
+    463,
+    "Menu",
+    "menubtn",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 20
+    }
+   ],
+   [
+    337,
+    489,
+    404,
+    519,
+    "Next",
+    "btn_blue",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 20
+    }
+   ],
+   [
+    432,
+    489,
+    503,
+    519,
+    "Next",
+    "btn_blue",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 20
+    }
+   ],
+   [
+    518,
+    489,
+    604,
+    519,
+    "Retry",
+    "btn_blue",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 20
+    }
+   ],
+   [
+    8,
+    554,
+    89,
+    584,
+    "Retry",
+    "btn_blue",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 20
+    }
+   ],
+   [
+    102,
+    554,
+    171,
+    584,
+    "Menu",
+    "menubtn",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 20
+    }
+   ],
+   [
+    182,
+    554,
+    251,
+    584,
+    "Menu",
+    "menubtn",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 20
+    }
+   ]
+  ]
+ },
+ "ET_M/ET2M005": {
+  "crop": [
+   0,
+   0,
+   640,
+   600
+  ],
+  "boxes": [
+   [
+    13,
+    9,
+    192,
+    36,
+    "Results Report",
+    "white",
+    "c",
+    {
+     "bg": [
+      16,
+      56,
+      120,
+      255
+     ],
+     "size": 22
+    }
+   ],
+   [
+    58,
+    90,
+    166,
+    120,
+    "Total Typed",
+    "white",
+    "l",
+    {
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ],
+     "pad": 1,
+     "vpad": 1,
+     "size": 20
+    }
+   ],
+   [
+    252,
+    108,
+    292,
+    146,
+    "",
+    "white",
+    "l",
+    {
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ]
+    }
+   ],
+   [
+    58,
+    178,
+    176,
+    207,
+    "Mistypes",
+    "white",
+    "l",
+    {
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ],
+     "pad": 1,
+     "vpad": 1,
+     "size": 20
+    }
+   ],
+   [
+    252,
+    195,
+    292,
+    233,
+    "",
+    "white",
+    "l",
+    {
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ]
+    }
+   ],
+   [
+    45,
+    250,
+    142,
+    280,
+    "Time Taken",
+    "white",
+    "l",
+    {
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ],
+     "pad": 1,
+     "vpad": 1,
+     "size": 19
+    }
+   ],
+   [
+    340,
+    83,
+    580,
+    117,
+    "Worst 5 Keys",
+    "dialog",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 24
+    }
+   ],
+   [
+    312,
+    433,
+    379,
+    463,
+    "Next",
+    "btn_blue",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 20
+    }
+   ],
+   [
+    423,
+    433,
+    507,
+    463,
+    "Retry",
+    "btn_blue",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 20
+    }
+   ],
+   [
+    549,
+    433,
+    619,
+    463,
+    "Menu",
+    "menubtn",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 20
+    }
+   ],
+   [
+    337,
+    489,
+    404,
+    519,
+    "Next",
+    "btn_blue",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 20
+    }
+   ],
+   [
+    432,
+    489,
+    503,
+    519,
+    "Next",
+    "btn_blue",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 20
+    }
+   ],
+   [
+    518,
+    489,
+    604,
+    519,
+    "Retry",
+    "btn_blue",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 20
+    }
+   ],
+   [
+    8,
+    554,
+    89,
+    584,
+    "Retry",
+    "btn_blue",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 20
+    }
+   ],
+   [
+    102,
+    554,
+    171,
+    584,
+    "Menu",
+    "menubtn",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 20
+    }
+   ],
+   [
+    182,
+    554,
+    251,
+    584,
+    "Menu",
+    "menubtn",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 20
+    }
+   ]
+  ]
+ },
+ "ET_M/ET3M009": {
+  "crop": [
+   0,
+   0,
+   640,
+   600
+  ],
+  "boxes": [
+   [
+    13,
+    9,
+    192,
+    36,
+    "Results Report",
+    "white",
+    "c",
+    {
+     "bg": [
+      16,
+      56,
+      120,
+      255
+     ],
+     "size": 22
+    }
+   ],
+   [
+    58,
+    90,
+    166,
+    120,
+    "Hit Rate",
+    "white",
+    "l",
+    {
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ],
+     "pad": 1,
+     "vpad": 1,
+     "size": 20
+    }
+   ],
+   [
+    58,
+    178,
+    176,
+    207,
+    "Mistype Rate",
+    "white",
+    "l",
+    {
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ],
+     "pad": 1,
+     "vpad": 1,
+     "size": 20
+    }
+   ],
+   [
+    45,
+    250,
+    142,
+    280,
+    "Time Taken",
+    "white",
+    "l",
+    {
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ],
+     "pad": 1,
+     "vpad": 1,
+     "size": 19
+    }
+   ],
+   [
+    340,
+    83,
+    580,
+    117,
+    "Worst 5 Keys",
+    "dialog",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 24
+    }
+   ],
+   [
+    312,
+    433,
+    379,
+    463,
+    "Next",
+    "btn_blue",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 20
+    }
+   ],
+   [
+    423,
+    433,
+    507,
+    463,
+    "Retry",
+    "btn_blue",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 20
+    }
+   ],
+   [
+    549,
+    433,
+    619,
+    463,
+    "Menu",
+    "menubtn",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 20
+    }
+   ],
+   [
+    337,
+    489,
+    404,
+    519,
+    "Next",
+    "btn_blue",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 20
+    }
+   ],
+   [
+    432,
+    489,
+    503,
+    519,
+    "Next",
+    "btn_blue",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 20
+    }
+   ],
+   [
+    518,
+    489,
+    604,
+    519,
+    "Retry",
+    "btn_blue",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 20
+    }
+   ],
+   [
+    8,
+    554,
+    89,
+    584,
+    "Retry",
+    "btn_blue",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 20
+    }
+   ],
+   [
+    102,
+    554,
+    171,
+    584,
+    "Menu",
+    "menubtn",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 20
+    }
+   ],
+   [
+    182,
+    554,
+    251,
+    584,
+    "Menu",
+    "menubtn",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 20
+    }
+   ]
+  ]
+ },
+ "ET_M/ET4M011": {
+  "crop": [
+   0,
+   0,
+   640,
+   600
+  ],
+  "boxes": [
+   [
+    13,
+    9,
+    192,
+    36,
+    "Results Report",
+    "white",
+    "c",
+    {
+     "bg": [
+      16,
+      56,
+      120,
+      255
+     ],
+     "size": 22
+    }
+   ],
+   [
+    58,
+    90,
+    166,
+    120,
+    "Questions",
+    "white",
+    "l",
+    {
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ],
+     "pad": 1,
+     "vpad": 1,
+     "size": 20
+    }
+   ],
+   [
+    252,
+    108,
+    292,
+    146,
+    "",
+    "white",
+    "l",
+    {
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ]
+    }
+   ],
+   [
+    345,
+    90,
+    465,
+    120,
+    "Correct",
+    "white",
+    "l",
+    {
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ],
+     "pad": 1,
+     "vpad": 1,
+     "size": 20
+    }
+   ],
+   [
+    539,
+    108,
+    579,
+    146,
+    "",
+    "white",
+    "l",
+    {
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ]
+    }
+   ],
+   [
+    345,
+    178,
+    465,
+    207,
+    "Mistypes",
+    "white",
+    "l",
+    {
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ],
+     "pad": 1,
+     "vpad": 1,
+     "size": 20
+    }
+   ],
+   [
+    539,
+    195,
+    579,
+    233,
+    "",
+    "white",
+    "l",
+    {
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ]
+    }
+   ],
+   [
+    70,
+    203,
+    166,
+    231,
+    "Time Taken",
+    "white",
+    "l",
+    {
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ],
+     "pad": 1,
+     "vpad": 1,
+     "size": 19
+    }
+   ],
+   [
+    312,
+    433,
+    379,
+    463,
+    "Next",
+    "btn_blue",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 20
+    }
+   ],
+   [
+    423,
+    433,
+    507,
+    463,
+    "Retry",
+    "btn_blue",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 20
+    }
+   ],
+   [
+    549,
+    433,
+    619,
+    463,
+    "Menu",
+    "menubtn",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 20
+    }
+   ],
+   [
+    337,
+    489,
+    404,
+    519,
+    "Next",
+    "btn_blue",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 20
+    }
+   ],
+   [
+    432,
+    489,
+    503,
+    519,
+    "Next",
+    "btn_blue",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 20
+    }
+   ],
+   [
+    518,
+    489,
+    604,
+    519,
+    "Retry",
+    "btn_blue",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 20
+    }
+   ],
+   [
+    8,
+    554,
+    89,
+    584,
+    "Retry",
+    "btn_blue",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 20
+    }
+   ],
+   [
+    102,
+    554,
+    171,
+    584,
+    "Menu",
+    "menubtn",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 20
+    }
+   ],
+   [
+    182,
+    554,
+    251,
+    584,
+    "Menu",
+    "menubtn",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 20
+    }
+   ]
+  ]
+ },
+ "ET_M/ET5M006": {
+  "crop": [
+   0,
+   0,
+   640,
+   600
+  ],
+  "boxes": [
+   [
+    13,
+    9,
+    192,
+    36,
+    "Results Report",
+    "white",
+    "c",
+    {
+     "bg": [
+      16,
+      56,
+      120,
+      255
+     ],
+     "size": 22
+    }
+   ],
+   [
+    58,
+    90,
+    176,
+    120,
+    "Correct",
+    "white",
+    "l",
+    {
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ],
+     "pad": 1,
+     "vpad": 1,
+     "size": 20
+    }
+   ],
+   [
+    252,
+    108,
+    292,
+    146,
+    "",
+    "white",
+    "l",
+    {
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ]
+    }
+   ],
+   [
+    345,
+    90,
+    430,
+    120,
+    "Accuracy",
+    "white",
+    "l",
+    {
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ],
+     "pad": 1,
+     "vpad": 1,
+     "size": 20
+    }
+   ],
+   [
+    58,
+    178,
+    170,
+    207,
+    "Misses",
+    "white",
+    "l",
+    {
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ],
+     "pad": 1,
+     "vpad": 1,
+     "size": 20
+    }
+   ],
+   [
+    252,
+    195,
+    292,
+    233,
+    "",
+    "white",
+    "l",
+    {
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ]
+    }
+   ],
+   [
+    343,
+    178,
+    470,
+    207,
+    "Max Combo",
+    "white",
+    "l",
+    {
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ],
+     "pad": 1,
+     "vpad": 1,
+     "size": 20
+    }
+   ],
+   [
+    541,
+    195,
+    581,
+    233,
+    "",
+    "white",
+    "l",
+    {
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ]
+    }
+   ],
+   [
+    312,
+    433,
+    379,
+    463,
+    "Next",
+    "btn_blue",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 20
+    }
+   ],
+   [
+    423,
+    433,
+    507,
+    463,
+    "Retry",
+    "btn_blue",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 20
+    }
+   ],
+   [
+    549,
+    433,
+    619,
+    463,
+    "Menu",
+    "menubtn",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 20
+    }
+   ],
+   [
+    337,
+    489,
+    404,
+    519,
+    "Next",
+    "btn_blue",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 20
+    }
+   ],
+   [
+    432,
+    489,
+    503,
+    519,
+    "Next",
+    "btn_blue",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 20
+    }
+   ],
+   [
+    518,
+    489,
+    604,
+    519,
+    "Retry",
+    "btn_blue",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 20
+    }
+   ],
+   [
+    8,
+    554,
+    89,
+    584,
+    "Retry",
+    "btn_blue",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 20
+    }
+   ],
+   [
+    102,
+    554,
+    171,
+    584,
+    "Menu",
+    "menubtn",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 20
+    }
+   ],
+   [
+    182,
+    554,
+    251,
+    584,
+    "Menu",
+    "menubtn",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 20
+    }
+   ]
+  ]
+ },
+ "ET_M/ET2M003": {
+  "crop": [
+   380,
+   380,
+   640,
+   512
+  ],
+  "boxes": [
+   [
+    515,
+    433,
+    550,
+    453,
+    "LEFT",
+    "counter",
+    "c",
+    {
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ],
+     "pad": 0,
+     "vpad": 0
+    }
+   ],
+   [
+    551,
+    456,
+    571,
+    477,
+    "",
+    "white",
+    "l",
+    {
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ]
+    }
+   ]
+  ]
+ },
+ "ET_M/ET3M004": {
+  "crop": [
+   0,
+   0,
+   340,
+   180
+  ],
+  "boxes": [
+   [
+    3,
+    17,
+    326,
+    96,
+    "TRAINING OVER",
+    "caption",
+    "c",
+    {
+     "bg": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "pad": 4,
+     "vpad": 6
+    }
+   ],
+   [
+    3,
+    97,
+    326,
+    177,
+    "SHUTDOWN",
+    "caption",
+    "c",
+    {
+     "bg": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "pad": 4,
+     "vpad": 6
+    }
+   ]
+  ]
+ },
+ "ET_M/ET4M003": {
+  "crop": [
+   0,
+   0,
+   200,
+   140
+  ],
+  "boxes": [
+   [
+    58,
+    39,
+    81,
+    80,
+    "LEFT",
+    "slate",
+    "c",
+    {
+     "erase": "dark",
+     "size": 11,
+     "pad": 0,
+     "vpad": 0
+    }
+   ],
+   [
+    143,
+    59,
+    164,
+    81,
+    "",
+    "slate",
+    "c",
+    {
+     "erase": "dark"
+    }
+   ]
+  ]
+ },
+ "ET_M/ET5M005": {
+  "crop": [
+   0,
+   0,
+   340,
+   200
+  ],
+  "boxes": [
+   [
+    3,
+    52,
+    43,
+    180,
+    "U\nN\nI\nT\n0\n1",
+    "white",
+    "c",
+    {
+     "erase": "light",
+     "size": 21,
+     "pad": 0,
+     "vpad": 0
+    }
+   ],
+   [
+    291,
+    52,
+    333,
+    180,
+    "U\nN\nI\nT\n0\n2",
+    "white",
+    "c",
+    {
+     "erase": "light",
+     "size": 21,
+     "pad": 0,
+     "vpad": 0
+    }
+   ]
+  ]
+ },
+ "ET_M/ET6M001": {
+  "crop": [
+   0,
+   0,
+   640,
+   130
+  ],
+  "boxes": [
+   [
+    20,
+    26,
+    212,
+    88,
+    "MOTION",
+    "magi",
+    "c",
+    {
+     "erase": "light",
+     "pad": 2,
+     "vpad": 8
+    }
+   ],
+   [
+    436,
+    26,
+    620,
+    88,
+    "RESOLUTION",
+    "magi",
+    "c",
+    {
+     "erase": "light",
+     "pad": 2,
+     "vpad": 8
+    }
+   ]
+  ]
+ },
+ "ET_M/ET6M002": {
+  "crop": [
+   0,
+   380,
+   340,
+   460
+  ],
+  "boxes": [
+   [
+    7,
+    414,
+    105,
+    452,
+    "VOTING",
+    "vote_y",
+    "c",
+    {
+     "erase": "light",
+     "pad": 2,
+     "vpad": 5
+    }
+   ],
+   [
+    119,
+    414,
+    217,
+    452,
+    "APPROVED",
+    "vote_g",
+    "c",
+    {
+     "erase": "light",
+     "pad": 2,
+     "vpad": 5
+    }
+   ],
+   [
+    230,
+    414,
+    329,
+    452,
+    "REJECTED",
+    "vote_r",
+    "c",
+    {
+     "erase": "light",
+     "pad": 2,
+     "vpad": 5
+    }
+   ]
+  ]
+ },
+ "ET_M/ET6M006": {
+  "crop": [
+   0,
+   0,
+   640,
+   690
+  ],
+  "boxes": [
+   [
+    13,
+    9,
+    192,
+    36,
+    "Results Report",
+    "white",
+    "c",
+    {
+     "bg": [
+      16,
+      56,
+      120,
+      255
+     ],
+     "size": 22
+    }
+   ],
+   [
+    58,
+    90,
+    176,
+    120,
+    "Correct",
+    "white",
+    "l",
+    {
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ],
+     "pad": 1,
+     "vpad": 1,
+     "size": 20
+    }
+   ],
+   [
+    252,
+    108,
+    292,
+    146,
+    "",
+    "white",
+    "l",
+    {
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ]
+    }
+   ],
+   [
+    58,
+    178,
+    176,
+    207,
+    "Typed",
+    "white",
+    "l",
+    {
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ],
+     "pad": 1,
+     "vpad": 1,
+     "size": 20
+    }
+   ],
+   [
+    252,
+    195,
+    292,
+    233,
+    "",
+    "white",
+    "l",
+    {
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ]
+    }
+   ],
+   [
+    312,
+    433,
+    379,
+    463,
+    "Next",
+    "btn_blue",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 20
+    }
+   ],
+   [
+    423,
+    433,
+    507,
+    463,
+    "Retry",
+    "btn_blue",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 20
+    }
+   ],
+   [
+    549,
+    433,
+    619,
+    463,
+    "Menu",
+    "menubtn",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 20
+    }
+   ],
+   [
+    161,
+    552,
+    228,
+    582,
+    "Next",
+    "btn_blue",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 20
+    }
+   ],
+   [
+    257,
+    553,
+    324,
+    583,
+    "Next",
+    "btn_blue",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 20
+    }
+   ],
+   [
+    342,
+    552,
+    428,
+    582,
+    "Retry",
+    "btn_blue",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 20
+    }
+   ],
+   [
+    438,
+    553,
+    524,
+    583,
+    "Retry",
+    "btn_blue",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 20
+    }
+   ],
+   [
+    469,
+    490,
+    538,
+    520,
+    "Menu",
+    "menubtn",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 20
+    }
+   ],
+   [
+    549,
+    491,
+    618,
+    521,
+    "Menu",
+    "menubtn",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 20
+    }
+   ],
+   [
+    372,
+    116,
+    600,
+    257,
+    "",
+    "dialog",
+    "c",
+    {
+     "erase": "dark"
+    }
+   ],
+   [
+    357,
+    120,
+    372,
+    238,
+    "",
+    "dialog",
+    "c",
+    {
+     "erase": "dark"
+    }
+   ],
+   [
+    372,
+    117,
+    600,
+    141,
+    "CERTIFICATE",
+    "dialog",
+    "c",
+    {
+     "erase": "none",
+     "pad": 1,
+     "vpad": 0,
+     "size": 21
+    }
+   ],
+   [
+    372,
+    142,
+    600,
+    170,
+    "Word Processing Exam, Grade 1\n(Tokyo-3 standard)",
+    "dialog",
+    "c",
+    {
+     "erase": "none",
+     "pad": 1,
+     "vpad": 0,
+     "size": 12
+    }
+   ],
+   [
+    374,
+    173,
+    598,
+    215,
+    "This certifies that you reached the above\ngrade in the 1st Practical Word Processing\nExam, held by this section with the\nsupport of Tokyo-3.",
+    "dialog",
+    "l",
+    {
+     "erase": "none",
+     "pad": 1,
+     "vpad": 0,
+     "size": 10
+    }
+   ],
+   [
+    374,
+    218,
+    598,
+    256,
+    "September 4, 2015\nTokyo-3 City Hall, Commerce and Industry\nPromotion Section, Section Chief Ono",
+    "dialog",
+    "l",
+    {
+     "erase": "none",
+     "pad": 1,
+     "vpad": 0,
+     "size": 10
+    }
+   ]
+  ]
+ },
+ "ET_M/ET7M019": {
+  "crop": [
+   0,
+   0,
+   768,
+   270
+  ],
+  "boxes": [
+   [
+    12,
+    9,
+    100,
+    39,
+    "Accuracy",
+    "white",
+    "l",
+    {
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ],
+     "pad": 1,
+     "vpad": 1,
+     "size": 20
+    }
+   ],
+   [
+    13,
+    100,
+    192,
+    132,
+    "Results Report",
+    "white",
+    "c",
+    {
+     "bg": [
+      16,
+      56,
+      118,
+      255
+     ],
+     "size": 22
+    }
+   ],
+   [
+    571,
+    2,
+    672,
+    31,
+    "Time Left",
+    "white",
+    "l",
+    {
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ],
+     "pad": 1,
+     "vpad": 1,
+     "size": 19
+    }
+   ],
+   [
+    8,
+    210,
+    226,
+    246,
+    "Press ×, Esc or right-click\nto close the results panel.",
+    "white",
+    "l",
+    {
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ],
+     "pad": 1,
+     "vpad": 1,
+     "size": 13
+    }
+   ],
+   [
+    304,
+    125,
+    371,
+    155,
+    "Next",
+    "btn_blue",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 20
+    }
+   ],
+   [
+    391,
+    125,
+    475,
+    155,
+    "Retry",
+    "btn_blue",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 20
+    }
+   ],
+   [
+    485,
+    125,
+    555,
+    155,
+    "Menu",
+    "menubtn",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 20
+    }
+   ],
+   [
+    585,
+    88,
+    652,
+    118,
+    "Next",
+    "btn_blue",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 20
+    }
+   ],
+   [
+    585,
+    137,
+    652,
+    167,
+    "Next",
+    "btn_blue",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 20
+    }
+   ],
+   [
+    574,
+    184,
+    660,
+    214,
+    "Retry",
+    "btn_blue",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 20
+    }
+   ],
+   [
+    574,
+    233,
+    660,
+    263,
+    "Retry",
+    "btn_blue",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 20
+    }
+   ],
+   [
+    670,
+    90,
+    739,
+    120,
+    "Menu",
+    "menubtn",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 20
+    }
+   ],
+   [
+    670,
+    139,
+    739,
+    169,
+    "Menu",
+    "menubtn",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 20
+    }
+   ]
+  ]
+ },
+ "ET_S/ET7S002": {
+  "crop": [
+   0,
+   0,
+   640,
+   100
+  ],
+  "boxes": [
+   [
+    52,
+    21,
+    165,
+    44,
+    "By Key",
+    "back",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 18
+    }
+   ],
+   [
+    200,
+    21,
+    298,
+    46,
+    "By Finger",
+    "tab_dim",
+    "c",
+    {
+     "erase": "inpaint",
+     "size": 18
+    }
+   ],
+   [
+    43,
+    50,
+    165,
+    77,
+    "Accuracy",
+    "back",
+    "l",
+    {
+     "erase": "dark",
+     "size": 21,
+     "pad": 2,
+     "vpad": 1
+    }
+   ]
+  ]
+ },
+ "ET_S/ET7S003": {
+  "crop": [
+   0,
+   630,
+   430,
+   720
+  ],
+  "boxes": [
+   [
+    125,
+    646,
+    189,
+    674,
+    "Menu",
+    "menubtn",
+    "c",
+    {
+     "erase": "light",
+     "size": 19
+    }
+   ],
+   [
+    196,
+    646,
+    260,
+    674,
+    "Menu",
+    "menubtn",
+    "c",
+    {
+     "erase": "light",
+     "size": 19
+    }
+   ],
+   [
+    7,
+    685,
+    99,
+    711,
+    "By Finger",
+    "tab_brown",
+    "c",
+    {
+     "erase": "dark",
+     "size": 19
+    }
+   ],
+   [
+    110,
+    685,
+    203,
+    711,
+    "By Finger",
+    "tab_brown",
+    "c",
+    {
+     "erase": "dark",
+     "size": 19
+    }
+   ],
+   [
+    214,
+    685,
+    308,
+    711,
+    "By Key",
+    "tab_brown",
+    "c",
+    {
+     "erase": "dark",
+     "size": 19
+    }
+   ],
+   [
+    318,
+    685,
+    412,
+    711,
+    "By Key",
+    "tab_brown",
+    "c",
+    {
+     "erase": "dark",
+     "size": 19
+    }
+   ]
+  ]
+ },
+ "ET_S/ET0S000": {
+  "crop": [
+   0,
+   0,
+   768,
+   16
+  ],
+  "boxes": [
+   [
+    5,
+    1,
+    37,
+    15,
+    "Quit",
+    "dialog",
+    "l",
+    {
+     "erase": "flat",
+     "size": 12,
+     "pad": 1,
+     "vpad": 0
+    }
+   ],
+   [
+    44,
+    1,
+    112,
+    15,
+    "Menu",
+    "dialog",
+    "l",
+    {
+     "erase": "flat",
+     "size": 12,
+     "pad": 1,
+     "vpad": 0
+    }
+   ],
+   [
+    644,
+    1,
+    677,
+    15,
+    "Quit",
+    "dialog",
+    "l",
+    {
+     "erase": "flat",
+     "size": 12,
+     "pad": 1,
+     "vpad": 0
+    }
+   ],
+   [
+    683,
+    1,
+    752,
+    15,
+    "Menu",
+    "dialog",
+    "l",
+    {
+     "erase": "flat",
+     "size": 12,
+     "pad": 1,
+     "vpad": 0
+    }
+   ]
+  ]
+ },
+ "ET_S/ET5S003": {
+  "crop": [
+   0,
+   40,
+   480,
+   460
+  ],
+  "boxes": [
+   [
+    92,
+    58,
+    438,
+    79,
+    "Choose your romaji style (Japanese typing only)",
+    "white",
+    "c",
+    {
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ],
+     "size": 14,
+     "pad": 1,
+     "vpad": 1
+    }
+   ],
+   [
+    165,
+    84,
+    233,
+    105,
+    "Kunrei",
+    "btn_blue",
+    "c",
+    {
+     "erase": "light",
+     "size": 18
+    }
+   ],
+   [
+    293,
+    84,
+    364,
+    105,
+    "Hepburn",
+    "btn_blue",
+    "c",
+    {
+     "erase": "light",
+     "size": 18
+    }
+   ],
+   [
+    96,
+    406,
+    424,
+    423,
+    "* Click a romaji to change just that one.",
+    "white",
+    "c",
+    {
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ],
+     "size": 13,
+     "pad": 1,
+     "vpad": 0
+    }
+   ],
+   [
+    332,
+    428,
+    411,
+    451,
+    "Cancel",
+    "menubtn",
+    "c",
+    {
+     "erase": "light",
+     "size": 18
+    }
+   ]
+  ]
+ },
+ "ET_S/ET5S004": {
+  "crop": [
+   150,
+   410,
+   370,
+   460
+  ],
+  "boxes": [
+   [
+    173,
+    424,
+    242,
+    447,
+    "Page 1",
+    "pagebtn",
+    "c",
+    {
+     "erase": "light",
+     "size": 18
+    }
+   ],
+   [
+    277,
+    424,
+    346,
+    447,
+    "Page 2",
+    "pagebtn",
+    "c",
+    {
+     "erase": "light",
+     "size": 18
+    }
+   ]
+  ]
+ },
+ "ET_S/ET5S005": {
+  "crop": [
+   150,
+   410,
+   370,
+   460
+  ],
+  "boxes": [
+   [
+    173,
+    424,
+    242,
+    447,
+    "Page 1",
+    "pagebtn",
+    "c",
+    {
+     "erase": "light",
+     "size": 18
+    }
+   ],
+   [
+    277,
+    424,
+    346,
+    447,
+    "Page 2",
+    "pagebtn",
+    "c",
+    {
+     "erase": "light",
+     "size": 18
+    }
+   ]
+  ]
+ },
+ "ET_S/ET5S006": {
+  "crop": [
+   0,
+   40,
+   480,
+   460
+  ],
+  "boxes": [
+   [
+    120,
+    80,
+    396,
+    102,
+    "Turn sounds on or off",
+    "white",
+    "c",
+    {
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ],
+     "size": 17,
+     "pad": 1,
+     "vpad": 1
+    }
+   ],
+   [
+    150,
+    161,
+    247,
+    197,
+    "Voice",
+    "white",
+    "c",
+    {
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ],
+     "size": 28,
+     "pad": 1,
+     "vpad": 1
+    }
+   ],
+   [
+    150,
+    281,
+    247,
+    317,
+    "Music",
+    "white",
+    "c",
+    {
+     "bg": [
+      16,
+      16,
+      16,
+      255
+     ],
+     "size": 28,
+     "pad": 1,
+     "vpad": 1
+    }
+   ],
+   [
+    332,
+    428,
+    411,
+    451,
+    "Cancel",
+    "menubtn",
+    "c",
+    {
+     "erase": "light",
+     "size": 18
+    }
+   ]
+  ]
+ }
+}
