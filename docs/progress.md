@@ -1,5 +1,14 @@
 # Progress
 
+## 2026-12-21 (night) - v1.01 RELEASED
+- Lesson 7 bonus screen logo in English (DECISIONS #30). Picture checked by extracting it from the rebuilt
+  test_j.bin; title, lesson menu and Lesson 1 (subtitles) seen in PCSX2 on the new disc (captures/rel/v101_*).
+- work/release/Evangelion.Typing-E.Keikaku.English.v1.01.xdelta (16,586,094 bytes; patched .bin CRC32
+  858F894E), README updated, pushed, GitHub release v1.01 published.
+Known unfinished (told to the user): real-PS2 check; Lesson 7 can't be reached in testing (PC CD-ROM); Lesson
+  4/6 end-of-round balloons not seen in the emulator; small Japanese marks kept (警告, 外, 危/安, scenery signs);
+  lessons capitals only (user's decision); review queue REVIEW_LOG.md not reviewed by the user.
+
 ## 2026-12-21 (night) - v1.0 RELEASED
 - The user said "publish as v1.0". tools/release.py (vcdiff.py from Oh My Goddess) made
   work/release/Evangelion.Typing-E.Keikaku.English.v1.0.xdelta (16,642,147 bytes) + README.txt; applying it to
@@ -19,7 +28,7 @@ Finished
 - Repo address from the user: https://github.com/shadwolf-labs/evatyping-ps2-en (CLAUDE.md, PLAN.md updated;
   nothing pushed - git waits until the translation is finished).
 Next
-- The same Typing E logo also shows in a Lesson 7 illustration (kept Japanese so far): user to say if it should match.
+- (done in v1.01) The same Typing E logo on the Lesson 7 bonus screen.
 
 ## 2026-12-21 (later) - real voice subtitles, script workbook
 Finished

@@ -10,7 +10,8 @@ the Evangelion series logo (on ET2S002) is kept.
   PROJECT: upright, blue-to-white gradient, white outline (like the kanji), on the dark panel (kanji area
            refilled from its border).
 
-  python tools/titlelogo.py            -> script/pics/ET_S/ET2S004.png (used by tools/build.py)
+  python tools/titlelogo.py            -> script/pics/ET_S/ET2S004.png and script/pics/ET_M/ET7M002.png (the
+                                          same logo on the Lesson 7 bonus picture; used by tools/build.py)
   python tools/titlelogo.py preview    -> also work/pics_preview/titlelogo.png (before | after, 2x)
 """
 import os
@@ -26,6 +27,9 @@ import picedit  # noqa: E402
 
 SRC = os.path.join(REPO, "work", "atlas", "ET_S", "ET2S004.png")
 DST = os.path.join(REPO, "script", "pics", "ET_S", "ET2S004.png")
+BONUS_SRC = os.path.join(REPO, "work", "atlas", "ET_M", "ET7M002.png")
+BONUS_DST = os.path.join(REPO, "script", "pics", "ET_M", "ET7M002.png")
+DX, DY = 142, 61                              # the logo's place on ET7M002 (matched pixel for pixel)
 S = 4  # supersampling
 
 YELLOW = (240, 200, 16)
@@ -136,9 +140,85 @@ def fill_panel(arr, x0, y0, x1, y1):
     arr[y0:y1, x0:x1] = img.round().astype(arr.dtype)
 
 
+def kanji_mask(orig):
+    """The kanji 計画 (outline + fill) inside their box on ET2S004, without the dark panel."""
+    m = np.zeros(orig.shape[:2], bool)
+    reg = orig[192:267, 203:349].astype(int)
+    m[192:267, 203:349] = (reg[..., 3] > 0) & ((reg[..., :3].mean(2) > 140) | (reg[..., 2] > 150))
+    return m
+
+
+def dilate(m):
+    g = m.copy()
+    g[1:] |= m[:-1]; g[:-1] |= m[1:]; g[:, 1:] |= m[:, :-1]; g[:, :-1] |= m[:, 1:]
+    return g
+
+
+def bonus(orig, erased, layer):
+    """The same logo on the Lesson 7 (bonus) picture ET_M/ET7M002, at +142,+61 over a cloudy sky with a bevelled
+    grid (tiles 160x104: dark line on each tile's right/bottom edge, white on its left/top). The katakana and kanji
+    are replaced by sky (filled from the surrounding sky), the redrawn E corner is copied, the lettering goes on
+    top, then the grid lines are shaded again over everything that changed."""
+    B = np.array(Image.open(BONUS_SRC).convert("RGBA"))
+    orig, erased, layer = orig[:300, :360], erased[:300, :360], layer[:300, :360]   # the logo only
+    H, W = orig.shape[:2]
+    # pixels of the logo that changed: either now drawn (E corner) or now empty (sky)
+    changed = (orig != erased).any(2)
+    changed |= kanji_mask(orig)
+    keep = erased[..., 3] > 0                 # erased logo still opaque there (the rebuilt E corner)
+    sky = changed & ~keep
+    sky = dilate(sky) & ~(orig[..., 3] > 0) | sky   # the katakana's soft edge on the sky
+    sky |= dilate(kanji_mask(orig))
+    big = lambda m: np.pad(m, ((DY, B.shape[0] - H - DY), (DX, B.shape[1] - W - DX)))  # noqa: E731
+    rows = np.zeros((H, W), bool)
+    rows[:111] = True                         # the E corner lies in rows 78-110; the panel below is not on ET7M002
+    put_e = big(changed & keep & rows)
+    B[put_e] = np.pad(erased, ((DY, B.shape[0] - H - DY), (DX, B.shape[1] - W - DX), (0, 0)))[put_e]
+    ys, xs = np.mgrid[0:B.shape[0], 0:B.shape[1]]
+    grid = (xs % 160 == 159) | (xs % 160 == 0) | (ys % 104 == 103) | (ys % 104 == 0)
+    c = B[..., :3].astype(int)
+    nonsky = ((c[..., 2] < 236) | (c[..., :3].min(2) > 236)) & ~grid
+    unknown = big(dilate(dilate(sky)) & ~(orig[..., 3] > 0) | sky) & ~put_e
+    box = np.zeros(B.shape[:2], bool)
+    box[DY:DY + 78, DX:DX + 262] = True       # above the E: only the katakana (and its soft edge) was there
+    box[DY + 190:DY + 269, DX + 201:DX + 351] = True   # the kanji box
+    unknown |= box & nonsky
+    # fill the sky from known sky (grid lines are not used as a source)
+    img = B[..., :3].astype(float)
+    known = ~unknown & ~grid
+    todo = unknown | grid
+    while (todo & ~known).any():
+        acc = np.zeros_like(img)
+        n = np.zeros(known.shape)
+        for dy, dx in ((1, 0), (-1, 0), (0, 1), (0, -1)):
+            k = np.roll(known, (dy, dx), (0, 1))
+            acc += np.roll(img, (dy, dx), (0, 1)) * k[..., None]
+            n += k
+        upd = ~known & (n > 0)
+        if not upd.any():
+            break
+        img[upd] = acc[upd] / n[upd][:, None]
+        known |= upd
+    B[unknown, :3] = img[unknown].round()
+    lay = np.pad(layer, ((DY, B.shape[0] - H - DY), (DX, B.shape[1] - W - DX), (0, 0)))
+    drawn = lay[..., 3] > 0
+    B[drawn] = lay[drawn]
+    touched = unknown | drawn | put_e
+    dark = touched & ((xs % 160 == 159) | (ys % 104 == 103))
+    light = touched & ~dark & ((xs % 160 == 0) | (ys % 104 == 0))
+    c = B[..., :3].astype(float)
+    B[dark, :3] = (c[dark] * 0.33 + np.array([4, 4, 16])).round()
+    B[light, :3] = (c[light] * 0.12 + 248 * 0.88).round()
+    B[touched, 3] = 255
+    os.makedirs(os.path.dirname(BONUS_DST), exist_ok=True)
+    Image.fromarray(B, "RGBA").save(BONUS_DST)
+    print("wrote", BONUS_DST)
+
+
 def build():
     orig = np.array(Image.open(SRC).convert("RGBA"))
     arr = orig.copy()
+    layer = np.zeros_like(arr)                # the English lettering, put over the erased logo at the end
 
     # --- TYPING ---------------------------------------------------------------------------------------
     arr[0:78, 0:262] = 0                      # the katakana (nothing else lives above the E)
@@ -155,9 +235,9 @@ def build():
     cov_f, cov_e = down(m), down(edge)
     h, w = cov_e.shape
     x, y = 6 + (250 - w) // 2, max(0, 98 - h)
-    put(arr, cov_e, SHADOW, x - 5, y + 6)     # drop shadow (down-left, like the katakana)
-    put(arr, cov_e, WHITE, x, y)
-    put_grad(arr, cov_f, (16, 144, 216), (16, 100, 184), x, y, y + 6, y + h - 6)
+    put(layer, cov_e, SHADOW, x - 5, y + 6)   # drop shadow (down-left, like the katakana)
+    put(layer, cov_e, WHITE, x, y)
+    put_grad(layer, cov_f, (16, 144, 216), (16, 100, 184), x, y, y + 6, y + h - 6)
 
     # --- PROJECT --------------------------------------------------------------------------------------
     fill_panel(arr, 203, 192, 349, 267)
@@ -168,13 +248,17 @@ def build():
     if w - 4 > 142:
         raise SystemExit(f"PROJECT is {w - 4} px wide with its outline, room for 142")
     x, y = 205 + (142 - w) // 2, 195 + (70 - h) // 2
-    put(arr, cov_e, WHITE, x, y)
-    put_grad(arr, cov_f, (40, 96, 168), (240, 240, 248), x, y, y + 4, y + h - 4)
+    put(layer, cov_e, WHITE, x, y)
+    put_grad(layer, cov_f, (40, 96, 168), (240, 240, 248), x, y, y + 4, y + h - 4)
 
+    erased = arr.copy()
+    drawn = layer[..., 3] > 0
+    arr[drawn] = layer[drawn]
     os.makedirs(os.path.dirname(DST), exist_ok=True)
     out = Image.fromarray(arr, "RGBA")
     out.save(DST)
     print("wrote", DST)
+    bonus(orig, erased, layer)
     return Image.fromarray(orig, "RGBA"), out
 
 
@@ -190,6 +274,15 @@ def main(argv):
             P.paste(bg.crop(box).resize((W, H), Image.NEAREST), (i * (W + 8), 0))
         p = os.path.join(REPO, "work", "pics_preview", "titlelogo.png")
         os.makedirs(os.path.dirname(p), exist_ok=True)
+        P.save(p)
+        print("preview", p)
+        a = Image.open(BONUS_SRC).convert("RGBA"); b = Image.open(BONUS_DST).convert("RGBA")
+        box = (100, 30, 560, 380)
+        P = Image.new("RGBA", ((box[2] - box[0]) * 4 + 8, (box[3] - box[1]) * 2), (90, 40, 90, 255))
+        P.paste(a.crop(box).resize(((box[2] - box[0]) * 2, (box[3] - box[1]) * 2), Image.NEAREST), (0, 0))
+        P.paste(b.crop(box).resize(((box[2] - box[0]) * 2, (box[3] - box[1]) * 2), Image.NEAREST),
+                ((box[2] - box[0]) * 2 + 8, 0))
+        p = os.path.join(REPO, "work", "pics_preview", "titlelogo_bonus.png")
         P.save(p)
         print("preview", p)
 

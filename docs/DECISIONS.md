@@ -114,3 +114,8 @@ while working unattended go here, each with how to reverse it.
     -> script/pics/ET_S/ET2S004.png; the top-left of the big E that the katakana covered is redrawn. The series
     logo (新世紀エヴァンゲリオン, ET2S002) stays Japanese, as on the English releases. Seen in PCSX2
     (captures/p26/title_b.png). Reverse: delete script/pics/ET_S/ET2S004.png and rebuild.
+30. The same English logo on the Lesson 7 bonus screen (ET_M/ET7M002, user 2026-12-21): the logo there is the
+    title's art at +142,+61 over a sky with a bevelled 160x104 grid; tools/titlelogo.py replaces the katakana
+    and kanji with sky (filled from the surrounding sky), copies the redrawn E corner and the lettering, and
+    shades the grid lines again -> script/pics/ET_M/ET7M002.png. Lesson 7 needs the PC CD-ROM, so it was
+    checked by extracting the picture from the rebuilt disc. Reverse: delete that file and rebuild.
