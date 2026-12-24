@@ -6,6 +6,8 @@ It is a touch-typing tutor played with a USB keyboard. Maya Ibuki is your teache
 the Evangelion cast: Misato cheers you on, Asuka and Rei fight with your keystrokes, and in the last lesson the
 MAGI vote while the self-destruct countdown runs.
 
+**Also known as:** Evangelion: Typing E Keikaku. **Platform:** PlayStation 2 (PS2).
+
 The lessons now teach **English typing**: every word list is English, from home-row drills to Evangelion
 terms, episode titles and short sentences.
 
