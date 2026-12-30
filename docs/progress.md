@@ -1,5 +1,12 @@
 # Progress
 
+## 2026-12-21 (night) - clean-up (user: "clean up any unneeded files but leave the patched version")
+- Deleted (all can be rebuilt with the README's build steps): captures (screenshots, savestates of old discs)
+  except captures/pcsx2, out/ (Ghidra), work/ disc, pac, atlas, audio, png, sheets, previews, the v1.0 patch.
+- Kept: original .bin/.cue, test_j.bin/.cue (= v1.01), work/release (v1.01 patch), work/asr (Whisper output),
+  script/ (xlsx, pics), tools, docs, captures/pcsx2 (to launch the game). Project folder 918 MB -> 242 MB.
+- To work on it again: redo README "Building from source" steps 2-3 (work/disc, work/pac, work/atlas).
+
 ## 2026-12-21 (night) - v1.01 RELEASED
 - Lesson 7 bonus screen logo in English (DECISIONS #30). Picture checked by extracting it from the rebuilt
   test_j.bin; title, lesson menu and Lesson 1 (subtitles) seen in PCSX2 on the new disc (captures/rel/v101_*).
